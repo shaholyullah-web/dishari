@@ -1,50 +1,146 @@
 <!DOCTYPE html>
 <html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>দিশারি অ্যাডমিন প্যানেল</title><meta name="robots" content="noindex">
+<title>দিশারি অ্যাডমিন</title><meta name="robots" content="noindex">
 <link rel="icon" href="../assets/img/favicon.png">
+<script src="https://accounts.google.com/gsi/client" async defer></script>
 <style>
 @font-face{font-family:Bornomala;src:url(../assets/fonts/bornomala-regular.woff2) format("woff2");font-weight:400}
 @font-face{font-family:Bornomala;src:url(../assets/fonts/bornomala-bold.woff2) format("woff2");font-weight:700}
 @font-face{font-family:Inter;src:url(../assets/fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400}
 @font-face{font-family:Inter;src:url(../assets/fonts/inter-latin-700-normal.woff2) format("woff2");font-weight:700}
-*{box-sizing:border-box}body{margin:0;font:400 17px/1.75 Bornomala,Inter,sans-serif;color:#111;background:#f6f5f1}
-.top{background:#111;color:#fff}.top .w{display:flex;align-items:center;gap:14px;padding:14px 20px}
-.top img{width:56px;height:56px}.top h1{margin:0;font-size:24px}.top a{margin-left:auto;color:#FFCC00;font-weight:700;text-decoration:none}
-.w{max-width:860px;margin:0 auto;padding:0 20px}
-.card{background:#fff;border-top:5px solid #FFCC00;padding:22px 24px;margin:22px 0}
-.card h2{margin:0 0 10px;font-size:22px}
-.big{display:block;text-align:center;background:#FFCC00;color:#111;font-weight:700;font-size:20px;padding:16px;border-radius:6px;text-decoration:none;margin:14px 0}
-ol li{margin:6px 0}code{background:#eee;padding:1px 6px;border-radius:3px;font-family:Inter,monospace;font-size:15px}
-.warn{background:#fff4d1;border-inline-start:4px solid #c8102e;padding:10px 14px;margin-top:12px}
+*{box-sizing:border-box}body{margin:0;font:400 16px/1.6 Bornomala,Inter,sans-serif;color:#111;background:#f4f3ef}
+.hd{background:#0d0d0d;color:#fff}.hd .w{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.hd img{width:44px;height:44px}.hd b{font-size:19px}.hd a{margin-inline-start:auto;color:#FFCC00;font-weight:700;text-decoration:none;font-size:14px}
+.w{max-width:760px;margin:0 auto;padding:0 14px}
+.card{background:#fff;border-top:4px solid #FFCC00;padding:18px;margin:16px 0;border-radius:2px}
+.card h2{margin:0 0 12px;font-size:19px}
+.center{text-align:center}.center p{color:#555;margin:6px 0 16px}
+#gbtn{display:flex;justify-content:center;min-height:44px}
+label{display:block;font-weight:700;font-size:14.5px;margin:12px 0 4px}
+label small{font-weight:400;color:#777}
+input,textarea,select{width:100%;font:400 16px Bornomala,Inter,sans-serif;padding:10px 11px;border:1px solid #cfcfcf;border-radius:4px;background:#fff}
+textarea{min-height:190px;line-height:1.7}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;background:#0d0d0d;color:#fff;font:700 16px Bornomala,sans-serif;padding:12px 18px;border-radius:4px;cursor:pointer}
+.btn.y{background:#FFCC00;color:#111;width:100%;font-size:18px;margin-top:16px}.btn.sm{padding:6px 11px;font-size:13.5px}.btn.ghost{background:#eee;color:#111}.btn.red{background:#C8102E}
+.btn[disabled]{opacity:.6;cursor:wait}
+.prev{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.prev img{width:96px;height:64px;object-fit:cover;border-radius:3px;border:1px solid #ddd}
+.me{display:flex;align-items:center;gap:8px;font-size:14px;color:#444;flex-wrap:wrap}.me b{color:#111}
+.msg{margin-top:10px;font-weight:700}.msg.ok{color:#0b7a3b}.msg.er{color:#C8102E}
+details{margin-top:12px}summary{cursor:pointer;font-weight:700;font-size:14.5px;color:#444}
+.list .it{display:grid;grid-template-columns:72px 1fr auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid #eee}
+.list .it img{width:72px;height:48px;object-fit:cover;border-radius:3px}.list .it .t{font-weight:700;font-size:14.5px;line-height:1.4}.list .it .m{font-size:12.5px;color:#777}
+.list .it .a{display:flex;gap:6px}
+.adm{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid #eee;font-family:Inter,sans-serif;font-size:14.5px}
+.hide{display:none!important}
+@media(max-width:560px){.row{grid-template-columns:1fr}.list .it{grid-template-columns:60px 1fr}.list .it img{width:60px;height:40px}.list .it .a{grid-column:1/-1}}
 </style></head><body>
-<div class="top"><div class="w"><img src="../assets/img/logo-180.png" alt=""><h1>দিশারি অ্যাডমিন প্যানেল</h1><a href="../">← ওয়েবসাইট</a></div></div>
+<div class="hd"><div class="w"><img src="../assets/img/logo-180.png" alt=""><b>দিশারি অ্যাডমিন</b><a href="../">← ওয়েবসাইট</a></div></div>
 <div class="w">
-<div class="card"><h2>খবর আপলোড করতে</h2>
-<a class="big" href="https://app.pagescms.org/shaholyullah-web/dishari/main/content/news" target="_blank" rel="noopener">অ্যাডমিন লগইন (GitHub দিয়ে)</a>
-<ol>
-<li>ওপরের হলুদ বাটনে চাপুন, তারপর <b>Sign in with GitHub</b> দিয়ে নিজের GitHub অ্যাকাউন্টে লগইন করুন। (প্রথমবার Pages CMS অনুমতি চাইলে Authorize চাপুন।)</li>
-<li><b>দিশারি: সব খবর</b> খুলে <b>সংবাদ / পোস্ট</b> তালিকার নিচে <b>+ Add</b> চাপুন।</li>
-<li>নতুন ঘরে পরপর লিখুন:
- <ul>
- <li><b>শিরোনাম (হেডলাইন)</b></li>
- <li><b>ক্যাপশন</b>: শিরোনামের নিচের ছোট এক-দুই লাইন</li>
- <li><b>পুরো খবর</b>: প্রতিটি অনুচ্ছেদ আলাদা ঘরে (+ চাপলে নতুন ঘর)</li>
- <li><b>ছবি / থাম্বনেইল</b>: ছবি আপলোড করুন</li>
- <li><b>সাংবাদিক / প্রতিবেদকের নাম</b></li>
- <li><b>বিভাগ</b> ও <b>তারিখ</b> বেছে নিন। সারাদেশের খবরে জেলার নামও দিন।</li>
- </ul></li>
-<li>ওপরের ডান কোণে <b>Save</b> চাপুন। এক-দুই মিনিটের মধ্যে খবরটি ওয়েবসাইটে সবার ওপরে চলে আসবে।</li>
-</ol>
-<p style="font-size:15px;color:#555">বাকি ঘরগুলো (আরও ছবি, ভিডিও লিংক, তথ্যসূত্র, অন্য ভাষা, লিংক আইডি) ঐচ্ছিক, দরকার না হলে খালি রাখুন। অন্য সংবাদমাধ্যম থেকে তথ্য নিলে নিজের ভাষায় লিখে “তথ্যসূত্র” ঘরে তাদের নাম ও লিংক দিন। ওয়েবসাইটে সব বাংলা লেখা নিজে থেকেই বর্ণমালা ফন্টে দেখাবে।</p>
-<div class="warn">কোনো খবর বড় করে প্রথমে দেখাতে চাইলে সেটিতে <b>প্রধান খবর</b> চালু করুন এবং আগের প্রধান খবর থেকে বন্ধ করে দিন।</div>
+
+<div class="card center" id="loginCard">
+ <h2>অ্যাডমিন লগইন</h2>
+ <p>Gmail দিয়ে লগইন করুন।</p>
+ <div id="gbtn"></div>
+ <p class="msg er" id="loginMsg"></p>
 </div>
-<div class="card"><h2>নতুন কাউকে অ্যাডমিন বানাতে (শুধু মালিকের জন্য)</h2>
-<ol>
-<li>যাকে দায়িত্ব দেবেন, তার একটি GitHub অ্যাকাউন্ট থাকতে হবে (github.com-এ ফ্রি খোলা যায়)।</li>
-<li>মালিক নিজের GitHub থেকে <a href="https://github.com/shaholyullah-web/dishari/settings/access" target="_blank" rel="noopener">github.com/shaholyullah-web/dishari/settings/access</a> খুলে <b>Add people</b> চাপুন, তার GitHub ইউজারনেম লিখে আমন্ত্রণ পাঠান।</li>
-<li>সে আমন্ত্রণ গ্রহণ করলেই ওপরের হলুদ বাটন দিয়ে লগইন করে খবর দিতে পারবে।</li>
-<li>দায়িত্ব সরাতে চাইলে একই পেজ থেকে তাকে Remove করুন।</li>
-</ol></div>
-<div class="card"><h2>পাঠকদের পাঠানো খবর</h2>
-<p>ওয়েবসাইটের <b>নিউজ পাঠান</b> ফর্ম থেকে পাঠকরা খবর পাঠালে তা আসবে WhatsApp <b>+880 1810-821377</b> নম্বরে অথবা <b>shaholyullah@gmail.com</b> ইমেইলে। যাচাই করে ওপরের নিয়মে প্রকাশ করুন।</p></div>
-</div></body></html>
+
+<div class="card center hide" id="reqCard">
+ <h2>অ্যাডমিন হওয়ার অনুরোধ</h2>
+ <p id="reqText"></p>
+ <button class="btn y" id="reqBtn" type="button" style="max-width:340px">অনুরোধ পাঠান</button>
+ <p><button class="btn sm ghost" id="logout2" type="button">অন্য Gmail দিয়ে লগইন</button></p>
+</div>
+
+<div id="app" class="hide">
+ <div class="card"><div class="me">লগইন: <b id="meEmail"></b> <button class="btn sm ghost" id="logout">লগআউট</button></div></div>
+
+ <div class="card">
+  <h2 id="formTitle">নতুন খবর</h2>
+  <form id="f" novalidate>
+   <input type="hidden" name="id">
+   <label>শিরোনাম</label><input name="title" required maxlength="300">
+   <label>ক্যাপশন <small>(শিরোনামের নিচের ছোট লাইন)</small></label><input name="caption" maxlength="400">
+   <label>খবর <small>(প্রতিটি অনুচ্ছেদ নতুন লাইনে)</small></label><textarea name="body" required></textarea>
+   <label>ছবি <small>(প্রথম ছবিটি থাম্বনেইল হবে; একাধিক দিতে পারেন)</small></label>
+   <input type="file" name="photos" accept="image/*" multiple><div class="prev" id="prev"></div>
+   <div class="row">
+    <div><label>প্রতিবেদকের নাম</label><input name="by" maxlength="80"></div>
+    <div><label>বিভাগ</label><select name="cat">
+     <option value="national">জাতীয়</option><option value="politics">রাজনীতি</option><option value="country">সারাদেশ</option><option value="world">আন্তর্জাতিক</option><option value="islam">ইসলাম</option><option value="economy">অর্থনীতি</option><option value="sports">খেলা</option><option value="tech">প্রযুক্তি</option><option value="edu">শিক্ষা</option><option value="health">স্বাস্থ্য</option><option value="podcast">পডকাস্ট</option><option value="interview">সাক্ষাৎকার</option></select></div>
+   </div>
+   <div class="row">
+    <div><label>জেলা / দেশ <small>(ঐচ্ছিক)</small></label><input name="place" maxlength="40"></div>
+    <div><label>তারিখ</label><input name="date" type="date"></div>
+   </div>
+   <details><summary>আরও (ঐচ্ছিক): ভিডিও লিংক, তথ্যসূত্র</summary>
+    <label>YouTube লিংক</label><input name="yt" inputmode="url">
+    <label>ফেসবুক রিল / পোস্টের লিংক</label><input name="fb" inputmode="url">
+    <div class="row"><div><label>তথ্যসূত্রের নাম</label><input name="srcName"></div><div><label>তথ্যসূত্রের লিংক</label><input name="srcUrl" inputmode="url"></div></div>
+   </details>
+   <button class="btn y" type="submit" id="pub">প্রকাশ করুন</button>
+   <button class="btn ghost hide" type="button" id="cancelEdit" style="width:100%;margin-top:8px">সম্পাদনা বাতিল</button>
+   <p class="msg" id="fmsg"></p>
+  </form>
+ </div>
+
+ <div class="card"><h2>প্রকাশিত খবর</h2><div class="list" id="list"></div></div>
+
+ <div class="card hide" id="reqListCard"><h2>অ্যাডমিন হওয়ার অনুরোধ</h2><div id="reqs"></div></div>
+ <div class="card hide" id="accessCard"><h2>অ্যাডমিনরা</h2>
+  <div class="row" style="grid-template-columns:1fr auto;align-items:end"><div><label>Gmail ঠিকানা</label><input id="newAdmin" type="email" placeholder="name@gmail.com"></div><button class="btn" id="addAdmin" type="button">যোগ করুন</button></div>
+  <div id="admins" style="margin-top:10px"></div>
+ </div>
+</div>
+</div>
+<script>
+const CLIENT_ID="958756998410-pn5k2q1pae4e23e9k5ubiqasgebcio6n.apps.googleusercontent.com";
+const CATN={national:"জাতীয়",politics:"রাজনীতি",country:"সারাদেশ",world:"আন্তর্জাতিক",islam:"ইসলাম",economy:"অর্থনীতি",sports:"খেলা",tech:"প্রযুক্তি",edu:"শিক্ষা",health:"স্বাস্থ্য",podcast:"পডকাস্ট",interview:"সাক্ষাৎকার"};
+const $=s=>document.querySelector(s);const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let TOKEN=sessionStorage.getItem("dtok")||"",ME=null,ARTS=[],PHOTOS=[];
+const ERR={"no-access":"এই Gmail-এর অ্যাক্সেস নেই। মালিকের কাছে অ্যাক্সেস চেয়ে নিন।","bad-token":"লগইনের মেয়াদ শেষ, আবার লগইন করুন।","login-required":"লগইন করুন।","missing":"শিরোনাম ও খবর লিখুন।","photo-required":"অন্তত একটি ছবি দিন।","image-too-large":"ছবি অনেক বড়।","storage-not-bound":"সার্ভারের স্টোরেজ এখনো যুক্ত হয়নি।","not-yours":"এটি অন্য কারও খবর।","bad-email":"সঠিক Gmail লিখুন।"};
+async function api(a,body){const r=await fetch("../api/admin/"+a,{method:body?"POST":"GET",headers:{authorization:"Bearer "+TOKEN,...(body?{"content-type":"application/json"}:{})},body:body?JSON.stringify(body):undefined});const d=await r.json().catch(()=>({error:"server"}));if(!r.ok){if(r.status===401){logout(ERR[d.error]||"")}throw new Error(ERR[d.error]||d.error||"সমস্যা হয়েছে")}return d}
+function showLogin(m){$("#app").classList.add("hide");$("#loginCard").classList.remove("hide");$("#loginMsg").textContent=m||""}
+function logout(m){TOKEN="";$("#reqCard").classList.add("hide");sessionStorage.removeItem("dtok");try{google.accounts.id.disableAutoSelect()}catch(e){}showLogin(m)}
+async function enter(){try{ME=await api("me")}catch(e){showLogin(e.message);return}
+ $("#loginCard").classList.add("hide");
+ if(!ME.isAdmin){$("#app").classList.add("hide");$("#reqCard").classList.remove("hide");reqState();return}
+ $("#reqCard").classList.add("hide");$("#app").classList.remove("hide");$("#meEmail").textContent=ME.email;
+ if(!$("#f").by.value)$("#f").by.value=sessionStorage.getItem("dname")||"";
+ ARTS=ME.articles||[];renderList();$("#accessCard").classList.toggle("hide",!ME.owner);if(ME.owner){renderAdmins(ME.admins||[]);renderReqs(ME.requests||[])}}
+function reqState(){$("#reqText").innerHTML=ME.requested?`<b>${esc(ME.email)}</b> থেকে অনুরোধ পাঠানো হয়েছে। মালিক গ্রহণ করলে এই পেজে আবার লগইন করলেই খবর দিতে পারবেন।`:`<b>${esc(ME.email)}</b> এখনো অ্যাডমিন নয়। খবর দিতে চাইলে অনুরোধ পাঠান।`;$("#reqBtn").classList.toggle("hide",!!ME.requested)}
+$("#reqBtn").onclick=async()=>{$("#reqBtn").disabled=true;try{await api("request",{});ME.requested=true;reqState()}catch(e){$("#reqText").textContent=e.message}finally{$("#reqBtn").disabled=false}};
+$("#logout2").onclick=()=>{$("#reqCard").classList.add("hide");logout("")};
+function renderReqs(l){$("#reqListCard").classList.toggle("hide",!l.length);$("#reqs").innerHTML=l.map(r=>`<div class="adm"><span>${esc(r.name?r.name+" · ":"")}${esc(r.email)}</span><span style="display:flex;gap:6px"><button class="btn sm" data-acc="${esc(r.email)}">গ্রহণ</button><button class="btn sm ghost" data-rej="${esc(r.email)}">বাতিল</button></span></div>`).join("");
+ document.querySelectorAll("[data-acc]").forEach(b=>b.onclick=async()=>{try{const r=await api("admins",{op:"accept",email:b.dataset.acc});renderAdmins(r.admins);renderReqs(r.requests)}catch(e){alert(e.message)}});
+ document.querySelectorAll("[data-rej]").forEach(b=>b.onclick=async()=>{try{const r=await api("admins",{op:"reject",email:b.dataset.rej});renderReqs(r.requests)}catch(e){alert(e.message)}})}
+function onCred(r){TOKEN=r.credential;sessionStorage.setItem("dtok",TOKEN);try{const p=JSON.parse(decodeURIComponent(escape(atob(TOKEN.split(".")[1].replace(/-/g,"+").replace(/_/g,"/")))));sessionStorage.setItem("dname",p.name||"")}catch(e){}enter()}
+function initG(){if(!window.google||!google.accounts){setTimeout(initG,200);return}
+ google.accounts.id.initialize({client_id:CLIENT_ID,callback:onCred,auto_select:false,ux_mode:"popup"});
+ google.accounts.id.renderButton($("#gbtn"),{theme:"filled_blue",size:"large",text:"signin_with",shape:"pill",locale:"bn"})}
+initG();if(TOKEN)enter();
+$("#logout").onclick=()=>logout("");
+const today=()=>new Date(Date.now()+6*3600e3).toISOString().slice(0,10);$("#f").date.value=today();
+function shrink(file){return new Promise((ok,no)=>{const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const M=1600;let w=im.width,h=im.height;if(w>M||h>M){const k=M/Math.max(w,h);w=Math.round(w*k);h=Math.round(h*k)}const c=document.createElement("canvas");c.width=w;c.height=h;c.getContext("2d").drawImage(im,0,0,w,h);ok(c.toDataURL("image/jpeg",.84))};im.onerror=no;im.src=fr.result};fr.onerror=no;fr.readAsDataURL(file)})}
+$("#f").photos.onchange=async e=>{PHOTOS=[];$("#prev").innerHTML="";for(const f of [...e.target.files].slice(0,8)){const d=await shrink(f);PHOTOS.push(d);$("#prev").insertAdjacentHTML("beforeend",`<img src="${d}" alt="">`)}};
+$("#f").onsubmit=async e=>{e.preventDefault();const f=e.target,m=$("#fmsg");m.className="msg";
+ if(!f.title.value.trim()||!f.body.value.trim()){m.className="msg er";m.textContent=ERR.missing;return}
+ if(!f.id.value&&!PHOTOS.length){m.className="msg er";m.textContent=ERR["photo-required"];return}
+ const place=f.place.value.trim();const body={id:f.id.value||undefined,title:f.title.value,caption:f.caption.value,body:f.body.value,by:f.by.value,cat:f.cat.value,date:f.date.value,yt:f.yt.value,fb:f.fb.value,srcName:f.srcName.value,srcUrl:f.srcUrl.value,images:PHOTOS};
+ if(place){if(f.cat.value==="world")body.country=place;else body.district=place}
+ $("#pub").disabled=true;$("#pub").textContent="প্রকাশ হচ্ছে…";
+ try{const r=await api("publish",body);m.className="msg ok";m.innerHTML=`খবর প্রকাশ হয়েছে। <a href="../#/a/${esc(r.id)}" target="_blank">দেখুন ›</a>`;const by=f.by.value;f.reset();f.by.value=by;f.date.value=today();PHOTOS=[];$("#prev").innerHTML="";cancelEdit();ME=await api("me");ARTS=ME.articles||[];renderList()}
+ catch(err){m.className="msg er";m.textContent=err.message}finally{$("#pub").disabled=false;if(!$("#f").id.value)$("#pub").textContent="প্রকাশ করুন"}};
+function renderList(){const mine=ARTS.filter(a=>ME.owner||a.owner===ME.email);
+ $("#list").innerHTML=mine.length?mine.map(a=>`<div class="it"><img src="../${esc(a.img)}" alt=""><div><div class="t">${esc(a.bn.t)}</div><div class="m">${esc(CATN[a.cat]||"")} · ${esc(a.date)}${a.by?" · "+esc(a.by):""}</div></div><div class="a"><a class="btn sm ghost" href="../#/a/${esc(a.id)}" target="_blank">দেখুন</a><button class="btn sm ghost" data-ed="${esc(a.id)}">সম্পাদনা</button><button class="btn sm red" data-del="${esc(a.id)}">মুছুন</button></div></div>`).join(""):`<p style="color:#777;margin:0">এখনো কোনো খবর নেই।</p>`;
+ document.querySelectorAll("[data-del]").forEach(b=>b.onclick=async()=>{if(!confirm("খবরটি মুছে ফেলবেন?"))return;try{await api("delete",{id:b.dataset.del});ARTS=ARTS.filter(x=>x.id!==b.dataset.del);renderList()}catch(e){alert(e.message)}});
+ document.querySelectorAll("[data-ed]").forEach(b=>b.onclick=()=>edit(b.dataset.ed))}
+function edit(id){const a=ARTS.find(x=>x.id===id);if(!a)return;const f=$("#f");f.id.value=a.id;f.title.value=a.bn.t;f.caption.value=a.bn.s||"";f.body.value=(a.bn.b||[]).join("\n\n");f.by.value=a.by||"";f.cat.value=a.cat;f.place.value=a.district||a.country||"";f.date.value=a.date;f.yt.value=a.yt||"";f.fb.value=a.fb||"";f.srcName.value=a.src?a.src[0]:"";f.srcUrl.value=a.src?a.src[1]:"";
+ PHOTOS=[];$("#prev").innerHTML=`<img src="../${esc(a.img)}" alt="">`;$("#formTitle").textContent="খবর সম্পাদনা";$("#pub").textContent="পরিবর্তন সেভ করুন";$("#cancelEdit").classList.remove("hide");f.scrollIntoView({behavior:"smooth"})}
+function cancelEdit(){const f=$("#f");f.id.value="";$("#formTitle").textContent="নতুন খবর";$("#pub").textContent="প্রকাশ করুন";$("#cancelEdit").classList.add("hide")}
+$("#cancelEdit").onclick=()=>{const by=$("#f").by.value;$("#f").reset();$("#f").by.value=by;$("#f").date.value=today();$("#prev").innerHTML="";PHOTOS=[];cancelEdit()};
+function renderAdmins(l){$("#admins").innerHTML=`<div class="adm"><span>shaholyullah@gmail.com</span><span style="color:#777;font-family:Bornomala">মালিক</span></div>`+l.map(e=>`<div class="adm"><span>${esc(e)}</span><button class="btn sm red" data-rm="${esc(e)}">সরান</button></div>`).join("");
+ document.querySelectorAll("[data-rm]").forEach(b=>b.onclick=async()=>{if(!confirm(b.dataset.rm+" এর অ্যাক্সেস সরাবেন?"))return;try{const r=await api("admins",{op:"remove",email:b.dataset.rm});renderAdmins(r.admins)}catch(e){alert(e.message)}})}
+$("#addAdmin").onclick=async()=>{const v=$("#newAdmin").value.trim();if(!v)return;try{const r=await api("admins",{op:"add",email:v});$("#newAdmin").value="";renderAdmins(r.admins)}catch(e){alert(e.message)}};
+</script>
+</body></html>

@@ -1,42 +1,9 @@
 {
- "ticker": {
-  "bn": [
-   "কুড়িগ্রাম সরকারি মহিলা কলেজের ছয় শিক্ষার্থী সরকারি মেডিকেলে ভর্তির সুযোগ পেয়েছেন",
-   "দিশারী পডকাস্টে ভাষা শেখার সহজ উপায় নিয়ে ফজলুল হক স্যার",
-   "মুফতি আব্দুল হান্নান কাসেমী (হাফি.)-এর বিশেষ সাক্ষাৎকার পর্যায়ক্রমে প্রকাশিত হচ্ছে",
-   "আরবি ভাষা শিক্ষা নিয়ে আরবিতে পূর্ণাঙ্গ পডকাস্ট প্রকাশিত"
-  ],
-  "en": [
-   "Six students of Kurigram Govt Women's College win places at government medical colleges",
-   "Fazlul Haque on the easy way to learn a language, on the Dishari Podcast",
-   "Special interview with Mufti Abdul Hannan Qasemi is being released in parts",
-   "Full Arabic-language podcast on learning Arabic now out"
-  ],
-  "hi": [
-   "कुड़ीग्राम सरकारी महिला कॉलेज की छह छात्राओं को सरकारी मेडिकल कॉलेजों में दाख़िला",
-   "दिशारी पॉडकास्ट में फ़ज़लुल हक़ सर: भाषा सीखने का आसान तरीका",
-   "मुफ़्ती अब्दुल हन्नान क़ासमी का विशेष साक्षात्कार क्रमशः प्रकाशित",
-   "अरबी भाषा सीखने पर अरबी में पूरा पॉडकास्ट जारी"
-  ],
-  "ur": [
-   "کڑی گرام سرکاری خواتین کالج کی چھ طالبات کو سرکاری میڈیکل کالجوں میں داخلہ",
-   "دشاری پوڈکاسٹ میں فضل الحق صاحب: زبان سیکھنے کا آسان طریقہ",
-   "مفتی عبدالحنان قاسمی کا خصوصی انٹرویو قسط وار شائع ہو رہا ہے",
-   "عربی زبان سیکھنے پر عربی میں مکمل پوڈکاسٹ جاری"
-  ],
-  "ar": [
-   "ست طالبات من كلية كوريغرام الحكومية للبنات يلتحقن بكليات طب حكومية",
-   "فضل الحق في بودكاست ديشاري: الطريق السهل لتعلّم اللغات",
-   "المقابلة الخاصة مع المفتي عبد الحنان القاسمي تُنشر على حلقات",
-   "بودكاست كامل باللغة العربية حول تعلّم العربية"
-  ]
- },
  "articles": [
   {
    "id": "mohila-medical",
-   "cat": "news",
+   "cat": "country",
    "date": "2026-12",
-   "lead": true,
    "hl": true,
    "img": "mohila-medical.jpg",
    "gallery": [
@@ -108,11 +75,840 @@
      "التقرير المصوّر: تخطيط وإشراف محمد فضل الحق، أستاذ مشارك في اللغة الإنجليزية، كلية كارمايكل، رانغبور. بمساعدة توشار كومار شيل. المونتاج: أولي الله، OU Production House."
     ]
    },
-   "hls": "assets/video/mohila-medical/index.txt"
+   "hls": "assets/video/mohila-medical/index.txt",
+   "district": "কুড়িগ্রাম",
+   "lead": true
+  },
+  {
+   "id": "family-card-phase4",
+   "cat": "national",
+   "date": "2026-12-24",
+   "src": [
+    "বিডিনিউজ টোয়েন্টিফোর",
+    "https://bangla.bdnews24.com/bangladesh/vrifuvbblm"
+   ],
+   "bn": {
+    "t": "রমজানের আগে ফ্যামিলি কার্ডের আওতায় আসছে আরও পরিবার, চতুর্থ ধাপ শুরু ২ জানুয়ারি",
+    "s": "মাসে আড়াই হাজার টাকা সহায়তা; একই দিনে চালু হচ্ছে কৃষক কার্ড ও ধর্মীয় নেতাদের সম্মানী",
+    "b": [
+     "সরকারের ফ্যামিলি কার্ড কর্মসূচির চতুর্থ ধাপ শুরু হচ্ছে আগামী ২ জানুয়ারি। পটুয়াখালী থেকে প্রধানমন্ত্রী এ ধাপের উদ্বোধন করবেন বলে জানিয়েছেন সমাজকল্যাণমন্ত্রী আবু জাফর মো. জাহিদ হোসেন। বৃহস্পতিবার সচিবালয়ে এক সংলাপে তিনি এ তথ্য দেন।",
+     "মন্ত্রী জানান, রমজানের আগেই ৪০ থেকে ৬০ লাখ পরিবারকে এই কার্ডের আওতায় আনার লক্ষ্য রয়েছে। নতুন ধাপে প্রায় পাঁচ লাখ পরিবার যুক্ত হবে। উদ্বোধনের দিন ৪৭ জেলার ৭১টি উপজেলায় কার্ড বিতরণ করা হবে। কার্ডধারী প্রতিটি পরিবার মাসে আড়াই হাজার টাকা সহায়তা পাবে।",
+     "গত ১০ মার্চ রাজধানীর কড়াইল বস্তি থেকে পাইলট কর্মসূচি শুরুর পর এ পর্যন্ত প্রায় ৭০ হাজার পরিবার সুবিধা পেয়েছে। দেশের আনুমানিক চার কোটি পরিবারের মধ্যে প্রায় ৩ কোটি ১০ লাখ পরিবারের তথ্য সংগ্রহ করা হয়েছে। আয়ের ভিত্তিতে পাঁচটি শ্রেণিতে ভাগ করে আপাতত অতিদরিদ্র ও দরিদ্র পরিবারগুলোকে নগদ সহায়তা দেওয়া হচ্ছে।",
+     "একই দিনে কৃষক কার্ড এবং ধর্মীয় নেতাদের মাসিক সম্মানী কার্যক্রমও চালু হবে। কার্ডগুলো সোনালী, জনতা, বাংলাদেশ কৃষি ও পূবালী ব্যাংকের সঙ্গে যুক্ত থাকবে, আর উপকারভোগীর ব্যাংক হিসাব স্বয়ংক্রিয়ভাবে খুলে যাবে। মন্ত্রী জানান, ৬ ডিসেম্বর থেকে কর্মসূচির ওয়েবসাইটে প্রায় আড়াই কোটিবার সাইবার হামলার চেষ্টা হলেও কোনোটি সফল হয়নি।"
+    ]
+   },
+   "en": {
+    "t": "More families to get Family Cards before Ramadan; phase four starts on 2 January",
+    "s": "Tk 2,500 a month in support; farmer cards and honoraria for religious leaders launch the same day",
+    "b": [
+     "Phase four of the government's Family Card programme starts on 2 January, with the Prime Minister launching it from Patuakhali, Social Welfare Minister Abu Jafar Md. Jahid Hossain said at the Secretariat on Thursday.",
+     "The aim is to cover 4 to 6 million families before Ramadan; about 500,000 families will join in the new phase, with cards handed out in 71 upazilas of 47 districts on launch day. Each card-holding family receives Tk 2,500 a month.",
+     "About 70,000 families have benefited since the pilot began at Korail in Dhaka on 10 March. Data on some 31 million families has been collected so far, out of an estimated 40 million.",
+     "Farmer cards and monthly honoraria for religious leaders also launch on 2 January. The cards are linked to Sonali, Janata, Bangladesh Krishi and Pubali banks, with accounts opened automatically."
+    ]
+   },
+   "img": "assets/img/th/family-card-phase4.jpg"
+  },
+  {
+   "id": "imam-honorarium",
+   "cat": "islam",
+   "date": "2026-12-24",
+   "src": [
+    "বিডিনিউজ টোয়েন্টিফোর, ঢাকা টাইমস, বাংলা ট্রিবিউন",
+    "https://bangla.bdnews24.com/bangladesh/vrifuvbblm"
+   ],
+   "bn": {
+    "t": "ইমাম-মুয়াজ্জিনদের মাসিক সম্মানী: নতুন পর্ব শুরু ২ জানুয়ারি",
+    "s": "ইমাম পাবেন ৫ হাজার, মুয়াজ্জিন ৩ হাজার ও খাদেম ২ হাজার টাকা",
+    "b": [
+     "মসজিদের ইমাম, মুয়াজ্জিন ও খাদেমসহ ধর্মীয় প্রতিষ্ঠানে দায়িত্ব পালনকারীদের সরকারি মাসিক সম্মানী কার্যক্রমের নতুন পর্ব শুরু হচ্ছে আগামী ২ জানুয়ারি। ফ্যামিলি কার্ডের চতুর্থ ধাপের সঙ্গে একই দিনে এটি চালু হবে বলে বৃহস্পতিবার জানিয়েছেন সমাজকল্যাণমন্ত্রী।",
+     "নির্ধারিত কাঠামো অনুযায়ী প্রতিটি নির্বাচিত মসজিদের ইমাম মাসে পাঁচ হাজার টাকা, মুয়াজ্জিন তিন হাজার টাকা এবং খাদেম দুই হাজার টাকা সম্মানী পাচ্ছেন। অর্থাৎ একটি মসজিদের জন্য মাসিক বরাদ্দ দশ হাজার টাকা।",
+     "চলতি ২০২৬-২৭ অর্থবছরে ৮৬ হাজারের বেশি ধর্মীয় প্রতিষ্ঠানের প্রায় ২ লাখ ৫৬ হাজার জন এই সম্মানী পাবেন, যার জন্য বরাদ্দ রাখা হয়েছে ১ হাজার ১০০ কোটি টাকা। ধর্ম প্রতিমন্ত্রী আগেই জানিয়েছিলেন, যাঁদের তথ্য এখনো তালিকায় ওঠেনি, তাঁরাও জুলাই থেকে বকেয়াসহ সম্মানী পাবেন।",
+     "চলতি বছরের ১৪ মার্চ রাজধানীর ওসমানী স্মৃতি মিলনায়তনে পাইলট প্রকল্প হিসেবে এ কার্যক্রমের উদ্বোধন হয়েছিল। আলেম-উলামাদের অনেকেই বলছেন, মসজিদের খেদমতে নিয়োজিতদের আর্থিক নিরাপত্তায় এটি একটি গুরুত্বপূর্ণ পদক্ষেপ।"
+    ]
+   },
+   "en": {
+    "t": "Monthly honoraria for imams and muezzins: new round begins on 2 January",
+    "s": "Imams receive Tk 5,000, muezzins Tk 3,000 and khadems Tk 2,000",
+    "b": [
+     "A new round of government monthly honoraria for imams, muezzins, khadems and other religious workers begins on 2 January, launched alongside phase four of the Family Card programme.",
+     "Under the scheme, each selected mosque's imam receives Tk 5,000 a month, the muezzin Tk 3,000 and the khadem Tk 2,000: Tk 10,000 per mosque.",
+     "In FY2026-27 about 256,000 people at more than 86,000 religious institutions are covered, with Tk 1,100 crore allocated. Those not yet listed are to receive arrears from July.",
+     "The programme was first launched as a pilot on 14 March at Osmani Memorial Auditorium in Dhaka."
+    ]
+   },
+   "img": "assets/img/th/imam-honorarium.jpg"
+  },
+  {
+   "id": "policy-rate-9",
+   "cat": "economy",
+   "date": "2026-12-24",
+   "src": [
+    "বিডিনিউজ টোয়েন্টিফোর",
+    "https://bangla.bdnews24.com/economy/o9rqgn538r"
+   ],
+   "bn": {
+    "t": "নীতি সুদহার কমিয়ে ৯ শতাংশ করল বাংলাদেশ ব্যাংক",
+    "s": "ছয় মাসের মধ্যে দ্বিতীয়বার সুদহার কমানো; মূল্যস্ফীতি কমায় এই সিদ্ধান্ত",
+    "b": [
+     "নীতি সুদহার বা রেপো রেট ৫০ বেসিস পয়েন্ট কমিয়ে সাড়ে ৯ শতাংশ থেকে ৯ শতাংশে নামিয়েছে কেন্দ্রীয় ব্যাংক। গভর্নর মোস্তাকুর রহমানের সভাপতিত্বে মুদ্রানীতি কমিটির বৈঠকে বুধবার এ সিদ্ধান্ত হয়। নতুন হার কার্যকর হবে ৩ জানুয়ারি থেকে।",
+     "নভেম্বরে মূল্যস্ফীতি কমে আসার পর এই সিদ্ধান্ত নেওয়া হয়েছে। বৈঠকে ঋণপ্রবাহ, বিনিয়োগ, কর্মসংস্থান, প্রবৃদ্ধি ও বৈদেশিক লেনদেনের ভারসাম্যও পর্যালোচনা করা হয়।",
+     "সুদহার করিডোরের ঊর্ধ্বসীমা স্ট্যান্ডিং লেন্ডিং ফ্যাসিলিটির হার ১১ থেকে কমিয়ে ১০ শতাংশ করা হয়েছে। তবে নিম্নসীমা স্ট্যান্ডিং ডিপোজিট ফ্যাসিলিটির হার সাড়ে ৭ শতাংশেই রাখা হয়েছে।",
+     "২০২৪ সালের অক্টোবর থেকে নীতি সুদহার ১০ শতাংশে স্থির ছিল। গত জুলাইয়ে প্রায় দুই বছর পর প্রথমবার তা কমানো হয়। ব্যবসায়ীরা আশা করছেন, ঋণের খরচ কমলে বিনিয়োগে গতি আসবে।"
+    ]
+   },
+   "en": {
+    "t": "Bangladesh Bank cuts policy rate to 9%",
+    "s": "Second cut in six months as inflation eases",
+    "b": [
+     "The central bank cut its policy (repo) rate by 50 basis points to 9%, effective 3 January, after a Monetary Policy Committee meeting chaired by Governor Mostaqur Rahman on Wednesday.",
+     "The decision followed a fall in November inflation. The committee also reviewed credit, investment, jobs, growth and the external balance.",
+     "The standing lending facility rate fell from 11% to 10%, while the standing deposit facility rate stayed at 7.5%.",
+     "The rate had been held at 10% from October 2024 until the first cut in July."
+    ]
+   },
+   "img": "assets/img/th/policy-rate-9.jpg"
+  },
+  {
+   "id": "third-terminal-week1",
+   "cat": "national",
+   "date": "2026-12-24",
+   "src": [
+    "বিডিনিউজ টোয়েন্টিফোর",
+    "https://bangla.bdnews24.com/bangladesh/crj3xkusuh"
+   ],
+   "bn": {
+    "t": "তৃতীয় টার্মিনালে প্রথম সপ্তাহে ২২ ফ্লাইটে ৩ হাজার ৪০৯ যাত্রী",
+    "s": "আপাতত বিমানের চারটি রুটের ফ্লাইট চলছে নতুন টার্মিনাল দিয়ে",
+    "b": [
+     "ঢাকার হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল দিয়ে প্রথম সপ্তাহে ২২টি ফ্লাইট চলাচল করেছে। ১৬ থেকে ২২ ডিসেম্বর পর্যন্ত এসব ফ্লাইটে যাত্রী ছিলেন মোট ৩ হাজার ৪০৯ জন।",
+     "এর মধ্যে ১২টি ফ্লাইটে এসেছেন ১ হাজার ৯৪০ জন, আর ১০টি ফ্লাইটে গেছেন ১ হাজার ৪৬৯ জন। বৃহস্পতিবার ব্যাংকক ও সিঙ্গাপুর থেকে দুটি ফ্লাইট নামবে এবং কুয়ালালামপুর ও আবুধাবির উদ্দেশে দুটি ফ্লাইট ছাড়বে।",
+     "বিজয় দিবসের রাতে টার্মিনালটি চালু হয়। প্রথম ফ্লাইট হিসেবে ২৫৫ জন যাত্রী নিয়ে কুয়ালালামপুরের উদ্দেশে উড়ে যায় বিমান বাংলাদেশ এয়ারলাইন্সের বিজি ৩৮৬।",
+     "অন্য আন্তর্জাতিক ফ্লাইটের যাত্রীদের আপাতত এক ও দুই নম্বর টার্মিনাল ব্যবহার করতে বলেছে কর্তৃপক্ষ। নতুন টার্মিনালে যেতে বিনা মূল্যে শাটল বাস চলছে। তথ্যের জন্য কল সেন্টার ১৩৬০০।"
+    ]
+   },
+   "en": {
+    "t": "Third terminal handles 3,409 passengers on 22 flights in first week",
+    "s": "Four Biman routes are using the new terminal for now",
+    "b": [
+     "The third terminal of Dhaka's Shahjalal International Airport handled 22 flights carrying 3,409 passengers between 16 and 22 December.",
+     "Arrivals: 1,940 passengers on 12 flights; departures: 1,469 on 10 flights.",
+     "The terminal opened on the night of Victory Day; the first flight, Biman's BG 386 to Kuala Lumpur, left with 255 passengers.",
+     "Other international passengers should use Terminals 1 and 2 for now. Free shuttle buses run to the new terminal; call centre: 13600."
+    ]
+   },
+   "img": "assets/img/th/third-terminal-week1.jpg"
+  },
+  {
+   "id": "up-election-phase2",
+   "cat": "politics",
+   "date": "2026-12-24",
+   "src": [
+    "বিডিনিউজ টোয়েন্টিফোর",
+    "https://bangla.bdnews24.com/bangladesh/ofwf2h9ixw"
+   ],
+   "bn": {
+    "t": "ইউপি নির্বাচনের দ্বিতীয় ধাপের তফসিল ঘোষণা, ভোট ৪ ফেব্রুয়ারি",
+    "s": "৬৩ জেলার ১২৮ উপজেলার প্রায় ১ হাজার ৭৬টি ইউনিয়নে ভোট",
+    "b": [
+     "ইউনিয়ন পরিষদ নির্বাচনের দ্বিতীয় ধাপের তফসিল ঘোষণা করেছে নির্বাচন কমিশন। বৃহস্পতিবার কমিশনের ভারপ্রাপ্ত সচিব জিয়াউদ্দীন আহমেদ এ তফসিল তুলে ধরেন। এ ধাপে ভোট হবে ৪ ফেব্রুয়ারি।",
+     "দেশের ৬৩ জেলার ১২৮টি উপজেলার প্রায় ১ হাজার ৭৬টি ইউনিয়নে এই ধাপে নির্বাচন হবে। মনোনয়নপত্র জমার শেষ দিন ৬ জানুয়ারি, যাচাই-বাছাই ৭ ও ৮ জানুয়ারি।",
+     "আপিল করা যাবে ৯ থেকে ১১ জানুয়ারি, আর আপিল নিষ্পত্তি হবে ১২ থেকে ১৪ জানুয়ারির মধ্যে। প্রার্থিতা প্রত্যাহারের শেষ দিন ১৬ জানুয়ারি। ১৭ জানুয়ারি প্রতীক বরাদ্দের পর শুরু হবে প্রচার।",
+     "কমিশন পাঁচ ধাপে ইউপি নির্বাচন করছে। প্রথম ধাপের ভোট ২১ জানুয়ারি। তৃতীয়, চতুর্থ ও পঞ্চম ধাপের ভোট হবে যথাক্রমে ২৯ এপ্রিল, ১৩ মে ও ২৭ মে।"
+    ]
+   },
+   "en": {
+    "t": "Union Parishad polls: second-phase schedule announced, voting on 4 February",
+    "s": "About 1,076 unions in 128 upazilas of 63 districts",
+    "b": [
+     "The Election Commission announced the schedule for the second phase of Union Parishad elections on Thursday; voting is on 4 February.",
+     "About 1,076 unions in 128 upazilas across 63 districts will vote. Nominations close on 6 January, with scrutiny on 7–8 January.",
+     "Appeals run 9–11 January and are settled 12–14 January. The withdrawal deadline is 16 January; symbols are allotted on 17 January, when campaigning begins.",
+     "Polls are being held in five phases: 21 January, 4 February, 29 April, 13 May and 27 May."
+    ]
+   },
+   "img": "assets/img/th/up-election-phase2.jpg"
+  },
+  {
+   "id": "mymensingh-quake",
+   "cat": "country",
+   "date": "2026-12-24",
+   "src": [
+    "ঢাকা ট্রিবিউন",
+    "https://www.dhakatribune.com/bangladesh/nation/428490/earthquake-cracks-mymensingh-cjm-court-building"
+   ],
+   "bn": {
+    "t": "৪.৮ মাত্রার ভূমিকম্পে ময়মনসিংহ সিজেএম আদালত ভবনে ফাটল",
+    "s": "আতঙ্কের কারণ নেই বলছে গণপূর্ত বিভাগ, তবে কারিগরি পরীক্ষার দাবি আইনজীবীদের",
+    "b": [
+     "বৃহস্পতিবার সকালের ভূমিকম্পে ময়মনসিংহের চিফ জুডিশিয়াল ম্যাজিস্ট্রেট (সিজেএম) আদালতের দশতলা ভবনের বিভিন্ন অংশে ফাটল দেখা দিয়েছে। যুক্তরাষ্ট্রের ভূতাত্ত্বিক জরিপ সংস্থা ইউএসজিএস জানিয়েছে, ভূমিকম্পটির মাত্রা ছিল ৪.৮।",
+     "ভূমিকম্পের উৎপত্তিস্থল নেত্রকোনা জেলার প্রায় ১৫ কিলোমিটার উত্তর-পূর্বে, কলমাকান্দা উপজেলার সীমান্ত এলাকায়। ভবনের কয়েকটি তলার দেয়াল, বিম-পিলারের সংযোগস্থল ও বারান্দায় ফাটল দেখা গেছে। কোথাও কোথাও পলেস্তারা খসে পড়ার উপক্রম হয়েছে।",
+     "ফায়ার সার্ভিস বড় কোনো ঝুঁকি দেখেনি। গণপূর্ত বিভাগের প্রকৌশলী বলেছেন, ফাটলগুলো সূক্ষ্ম, আতঙ্কিত হওয়ার কারণ নেই; তবে আরও কারিগরি পরীক্ষা করা হবে। এ ঘটনায় কেউ আহত হওয়ার খবর পাওয়া যায়নি।",
+     "প্রতিদিন বিপুলসংখ্যক বিচারপ্রার্থী, সাক্ষী ও আইনজীবী এ ভবনে আসেন। তাই দ্রুত কারিগরি মূল্যায়ন, মেরামত এবং ঝুঁকিপূর্ণ কক্ষের বিকল্প ব্যবস্থার দাবি জানিয়েছেন আইনজীবী ও কর্মচারীরা।"
+    ]
+   },
+   "en": {
+    "t": "4.8-magnitude earthquake cracks Mymensingh CJM court building",
+    "s": "Engineers say no cause for panic; lawyers want a technical assessment",
+    "b": [
+     "Thursday morning's earthquake left cracks in several parts of the 10-storey Chief Judicial Magistrate court building in Mymensingh. The USGS measured it at magnitude 4.8.",
+     "The epicentre was near the Kalmakanda border area, about 15 km northeast of Netrokona. Cracks appeared in walls, beam-pillar joints and balconies.",
+     "The fire service saw no major risk, and a Public Works engineer called the cracks hairline, though further checks are planned. No injuries were reported.",
+     "Lawyers and staff have asked for an urgent technical assessment and repairs."
+    ]
+   },
+   "district": "ময়মনসিংহ",
+   "img": "assets/img/th/mymensingh-quake.jpg"
+  },
+  {
+   "id": "natore-derailment",
+   "cat": "country",
+   "date": "2026-12-24",
+   "src": [
+    "যমুনা টিভি, বিডিনিউজ টোয়েন্টিফোর",
+    "https://www.jamuna.tv/all-bangladesh/670302"
+   ],
+   "bn": {
+    "t": "নাটোরে দ্রুতযান এক্সপ্রেস লাইনচ্যুত, কুড়িগ্রাম এক্সপ্রেসসহ উত্তরাঞ্চলের চার ট্রেনের যাত্রা বাতিল",
+    "s": "দুর্বৃত্তরা রেললাইন উপড়ে ফেলেছিল বলে জানিয়েছে রেলওয়ে; হতাহতের খবর নেই",
+    "b": [
+     "নাটোরের নলডাঙ্গা উপজেলায় ঢাকা-পঞ্চগড় রুটের দ্রুতযান এক্সপ্রেস ট্রেনের পাঁচটি বগি লাইনচ্যুত হয়েছে। বুধবার দিবাগত রাত ৩টার দিকে খাজুরা ইউনিয়নের দুর্লভপুর এলাকায় বীরকুৎসা রেলগেট পার হওয়ার পর এ দুর্ঘটনা ঘটে। প্রায় ১৬ ফুট রেললাইন ক্ষতিগ্রস্ত হয়েছে।",
+     "রেলওয়ের ভাষ্য অনুযায়ী, দুর্বৃত্তরা রেললাইন উপড়ে ফেলায় ট্রেনটি লাইনচ্যুত হয়। এতে কারও হতাহত হওয়ার খবর পাওয়া যায়নি। খবর পেয়ে নলডাঙ্গা থানা পুলিশ ঘটনাস্থলে গিয়ে যাত্রীদের নিরাপদে গন্তব্যে পৌঁছানোর ব্যবস্থা করে।",
+     "ঢাকা রেলস্টেশনের মাস্টার মো. আনোয়ার হোসেন জানান, ঢাকা-পঞ্চগড় ও ঢাকা-কুড়িগ্রাম রুটে ট্রেন চলাচল বন্ধ থাকায় বৃহস্পতিবার সকাল থেকে একতা এক্সপ্রেস, চিলাহাটি এক্সপ্রেস, পঞ্চগড় এক্সপ্রেস এবং কুড়িগ্রাম এক্সপ্রেসের যাত্রা বাতিল করা হয়েছে। শীতের ছুটিতে উত্তরবঙ্গগামী বহু যাত্রী এতে ভোগান্তিতে পড়েছেন।"
+    ]
+   },
+   "en": {
+    "t": "Drutojan Express derails in Natore; four northbound trains including Kurigram Express cancelled",
+    "s": "Railway says miscreants removed a section of track; no casualties",
+    "b": [
+     "Five coaches of the Dhaka-Panchagarh Drutojan Express derailed at around 3am near Durlavpur, Naldanga, Natore, after about 16 feet of track was damaged.",
+     "No casualties were reported. Ekota, Chilahati, Panchagarh and Kurigram Express services from Dhaka were cancelled on Thursday."
+    ]
+   },
+   "district": "নাটোর",
+   "img": "assets/img/th/natore-derailment.jpg"
+  },
+  {
+   "id": "gaza-isf",
+   "cat": "world",
+   "date": "2026-12-24",
+   "src": [
+    "বিডিনিউজ টোয়েন্টিফোর",
+    "https://bangla.bdnews24.com/world/rjhm30hjew"
+   ],
+   "bn": {
+    "t": "গাজায় ফেব্রুয়ারির মধ্যে আন্তর্জাতিক বাহিনী মোতায়েনের পরিকল্পনা",
+    "s": "যুদ্ধবিরতির পরও নিহত অন্তত ১ হাজার ৭০০ ফিলিস্তিনি; বোর্ডকে ইসরায়েলের পক্ষে থাকার অভিযোগ হামাসের",
+    "b": [
+     "যুক্তরাষ্ট্র-সমর্থিত ‘বোর্ড অব পিস’ জানুয়ারির মাঝামাঝি থেকে ফেব্রুয়ারির মধ্যে গাজায় একটি আন্তর্জাতিক স্থিতিশীলতা বাহিনী (আইএসএফ) মোতায়েনের পরিকল্পনা করছে। বোর্ডের জ্যেষ্ঠ উপদেষ্টা জশ গ্রুয়েনবাম এক সাক্ষাৎকারে এ কথা জানান।",
+     "মার্কিন জেনারেল জ্যাসপার জেফার্সের নেতৃত্বে এই বাহিনী ৬০ দিনের মধ্যে মোতায়েন হওয়ার কথা। মরক্কো, কসোভো ও আলবেনিয়ার সঙ্গে সমঝোতা হয়েছে; গাজার বেসামরিক পুলিশকে প্রশিক্ষণ দেবে মিসর। গ্রুয়েনবাম বলেন, পুনর্গঠনের শর্ত হিসেবে হামাসকে নিরস্ত্র করতে হবে।",
+     "অঞ্চলের দেশগুলো পুনর্গঠনে এক হাজার কোটি ডলারের বেশি দেওয়ার প্রতিশ্রুতি দিয়েছে। প্রশাসন চালাতে একটি টেকনোক্র্যাট কমিটি গঠনের কথাও রয়েছে।",
+     "হামাস বলছে, বোর্ড ইসরায়েলের পক্ষ নিচ্ছে এবং গাজায় প্রতিদিনের হত্যাকাণ্ড উপেক্ষা করছে। যুদ্ধবিরতির পর থেকে অন্তত ১ হাজার ৭০০ ফিলিস্তিনি নিহত হয়েছেন। ২০২৩ সালের ৭ অক্টোবর থেকে মোট নিহতের সংখ্যা অন্তত ৭৫ হাজার।"
+    ]
+   },
+   "en": {
+    "t": "Plan to deploy an international force in Gaza by February",
+    "s": "At least 1,700 Palestinians killed since the ceasefire; Hamas accuses the board of siding with Israel",
+    "b": [
+     "The US-backed Board of Peace plans to deploy an International Stabilization Force in Gaza between mid-January and February, senior adviser Josh Gruenbaum said.",
+     "Led by US Gen. Jasper Jeffers, the force has understandings with Morocco, Kosovo and Albania; Egypt will train Gaza's civilian police. Gruenbaum said reconstruction depends on Hamas disarming.",
+     "Regional states have pledged over $10 billion for reconstruction.",
+     "Hamas says the board sides with Israel and ignores daily killings. At least 1,700 Palestinians have been killed since the ceasefire, and at least 75,000 since 7 October 2023."
+    ]
+   },
+   "region": "মধ্যপ্রাচ্য",
+   "country": "ফিলিস্তিন",
+   "img": "assets/img/th/gaza-isf.jpg"
+  },
+  {
+   "id": "cambodia-bodies",
+   "cat": "national",
+   "date": "2026-12-24",
+   "src": [
+    "বিডিনিউজ টোয়েন্টিফোর",
+    "https://bangla.bdnews24.com/bangladesh/9qmzsihifs"
+   ],
+   "bn": {
+    "t": "কম্বোডিয়ার মর্গে পড়ে আছে অন্তত ২৫ বাংলাদেশির মরদেহ",
+    "s": "প্রতারণার চক্রে পড়ে কাজে গিয়ে অনেকে অসুস্থ হয়ে মারা গেছেন; দেশে আনতে খরচ ১০-১২ হাজার ডলার",
+    "b": [
+     "কম্বোডিয়ার বিভিন্ন হাসপাতালের মর্গে অন্তত ২৫ জন বাংলাদেশির মরদেহ পড়ে আছে। বেসরকারি সংগঠন অনির্বাণ সারভাইভার ভয়েস ফাউন্ডেশনের তালিকায় এ তথ্য উঠে এসেছে। কিছু মরদেহ ২০২২ সাল থেকে সেখানে রয়েছে বলে জানা গেছে।",
+     "মৃতদের কেউ স্বাভাবিকভাবে মারা গেছেন, আবার অনেকে প্রতারণামূলক কাজে জড়িয়ে পড়ার পর অনাহার ও অপুষ্টিতে অসুস্থ হয়ে মারা যান। মৌলভীবাজারের ১৯ বছরের তরুণ মতিউর রহমান নাঈম মারা যান ৪ নভেম্বর; তাঁর মরদেহ এখনো পায়নি পরিবার।",
+     "জনশক্তি ব্যুরোর তথ্যে ২০২৪ সালের জানুয়ারি থেকে ১৬ হাজার ৮৯২ জন কম্বোডিয়া গেছেন। এখন সেখানে তিন থেকে চার হাজার বাংলাদেশি আটকে আছেন, যাঁদের প্রায় ১ হাজার ৮০০ জন দেশে ফেরার অপেক্ষায়। একটি মরদেহ দেশে আনতে খরচ পড়ে ১০ থেকে ১২ হাজার ডলার।",
+     "কম্বোডিয়ায় বাংলাদেশের দূতাবাস নেই; থাইল্যান্ডের দূতাবাস দেশটির দায়িত্ব পালন করে। ওয়েজ আর্নার্স কল্যাণ বোর্ড জানিয়েছে, বিএমইটি নিবন্ধিতদের মরদেহ বোর্ডের খরচে ফেরানো হবে, অন্যদের জন্য মন্ত্রণালয়ের অন্য বাজেট ব্যবহার করা হবে।"
+    ]
+   },
+   "en": {
+    "t": "Bodies of at least 25 Bangladeshis lie in Cambodian morgues",
+    "s": "Many lured into scam work fell ill; repatriation costs $10,000–12,000",
+    "b": [
+     "At least 25 Bangladeshi bodies are held in Cambodian hospital morgues, according to a list from Anirban Survivor Voice Foundation; some have been there since 2022.",
+     "Some died naturally; others fell ill from hunger and malnutrition after being lured into scam work.",
+     "Since January 2024, 16,892 people went to Cambodia. Some 3,000–4,000 Bangladeshis are stranded there, about 1,800 waiting to return.",
+     "Bangladesh has no embassy in Cambodia. The welfare board says registered workers' bodies will be repatriated at its expense."
+    ]
+   },
+   "country": "কম্বোডিয়া",
+   "img": "assets/img/th/cambodia-bodies.jpg"
+  },
+  {
+   "id": "us-imports-rise",
+   "cat": "economy",
+   "date": "2026-12-24",
+   "src": [
+    "বিডিনিউজ টোয়েন্টিফোর",
+    "https://bangla.bdnews24.com/business/i5hgy5brb8"
+   ],
+   "bn": {
+    "t": "যুক্তরাষ্ট্র থেকে আমদানি বাড়ছে, কমছে ভারত থেকে",
+    "s": "চলতি অর্থবছরের প্রথম প্রান্তিকে মার্কিন পণ্য আমদানি বেড়েছে ৪১ শতাংশের বেশি",
+    "b": [
+     "চলতি ২০২৬-২৭ অর্থবছরের জুলাই-সেপ্টেম্বর প্রান্তিকে যুক্তরাষ্ট্র থেকে আমদানি ৪১ দশমিক ৩৬ শতাংশ বেড়েছে, যা প্রধান উৎস দেশগুলোর মধ্যে সবচেয়ে বেশি। বাংলাদেশ ব্যাংকের তথ্যে এমন চিত্র পাওয়া গেছে।",
+     "এ সময়ে যুক্তরাষ্ট্র থেকে আমদানি হয়েছে প্রায় ১০৭ কোটি ডলারের পণ্য, আগের বছরের একই সময়ে যা ছিল ৭৫ কোটি ৮০ লাখ ডলার। আমদানির উৎস হিসেবে দেশটি এখন চতুর্থ স্থানে উঠে এসেছে। জ্বালানি তেল, তুলা, লোহা-ইস্পাত ও খাদ্যশস্য আমদানির শীর্ষে।",
+     "অন্যদিকে দ্বিতীয় বৃহত্তম উৎস ভারত থেকে আমদানি গত অর্থবছরে ১১ দশমিক ৬৯ শতাংশ কমে ৮৫০ কোটি ডলারে নেমেছে। শীর্ষে থাকা চীন থেকে আমদানি হয়েছে ১ হাজার ৯২১ কোটি ডলারের পণ্য।",
+     "গত ফেব্রুয়ারিতে যুক্তরাষ্ট্রের সঙ্গে পারস্পরিক বাণিজ্য চুক্তি সইয়ের পর এই পরিবর্তন দেখা যাচ্ছে। চুক্তির আওতায় মার্কিন কৃষিপণ্য, জ্বালানি ও উড়োজাহাজ কেনার প্রতিশ্রুতি দিয়েছে বাংলাদেশ।"
+    ]
+   },
+   "en": {
+    "t": "Imports from the US rising, from India falling",
+    "s": "US imports up over 41% in the first quarter of the fiscal year",
+    "b": [
+     "Imports from the US grew 41.36% in July–September 2026, the fastest among Bangladesh's main sources, Bangladesh Bank data show.",
+     "They reached about $1.07 billion, against $758 million a year earlier; the US is now the fourth-largest source. Fuel, cotton, steel and cereals lead.",
+     "Imports from India, the second-largest source, fell 11.69% to $8.5 billion last fiscal year. China remains top at $19.21 billion.",
+     "The shift follows the reciprocal trade agreement with the US signed in February."
+    ]
+   },
+   "img": "assets/img/th/us-imports-rise.jpg"
+  },
+  {
+   "id": "afghan-pak-strike",
+   "cat": "world",
+   "date": "2026-12-24",
+   "src": [
+    "বিডিনিউজ টোয়েন্টিফোর (রয়টার্স)",
+    "https://bangla.bdnews24.com/world/pf0zw7syat"
+   ],
+   "bn": {
+    "t": "পাকিস্তানে পাল্টা হামলার দাবি আফগান বাহিনীর",
+    "s": "আগে পাকিস্তানের বিমান হামলায় আফগানিস্তানে বেসামরিক মানুষ নিহত হওয়ার অভিযোগ",
+    "b": [
+     "পাকিস্তানের উত্তর-পশ্চিমাঞ্চলের উত্তর ওয়াজিরিস্তানে একটি স্থাপনায় পাল্টা হামলা চালানোর কথা জানিয়েছে আফগানিস্তানের প্রতিরক্ষা মন্ত্রণালয়। তাদের দাবি, পাকিস্তানের বিমান হামলার জবাবে এ অভিযান চালানো হয়েছে।",
+     "আফগানিস্তানের দাবি, ওই স্থাপনায় প্রায় ৬০ জন ছিল এবং তাদের বেশির ভাগ হতাহত হয়েছে। রয়টার্স এসব দাবি স্বাধীনভাবে যাচাই করতে পারেনি।",
+     "তালেবান সরকার বলছে, পাকিস্তানের বিমান হামলায় আফগানিস্তানে তিনটি বাড়ি ধ্বংস হয়েছে এবং অন্তত ১২ জন নিহত হয়েছেন। পাকিস্তানের দাবি, তাদের হামলায় ১৯ জন জঙ্গি নিহত হয়েছে। জাতিসংঘ মিশন জানিয়েছে, শিশুসহ অন্তত আটজন বেসামরিক মানুষ নিহত ও ১৯ জন আহত হয়েছেন।",
+     "আফগানিস্তানের এই দাবিকে কয়েক ঘণ্টার মধ্যেই ‘কাল্পনিক’ ও ‘ভিত্তিহীন’ বলে প্রত্যাখ্যান করেছে পাকিস্তানের তথ্য মন্ত্রণালয়। ৪ ডিসেম্বর বেলুচিস্তানের রেকো দিক খনিতে হামলার পর দুই প্রতিবেশী মুসলিম দেশের মধ্যে উত্তেজনা বাড়ে; ২০২৫ সাল থেকে দুই দেশের মধ্যে কয়েক দফা সংঘর্ষ হয়েছে।"
+    ]
+   },
+   "en": {
+    "t": "Afghan forces claim retaliatory strike inside Pakistan",
+    "s": "Follows Pakistani air strikes that reportedly killed civilians in Afghanistan",
+    "b": [
+     "Afghanistan's defence ministry says its forces struck a facility in North Waziristan in retaliation for Pakistani air strikes.",
+     "Kabul says about 60 people were at the site; Reuters could not verify the claims.",
+     "The Taliban government says Pakistani strikes killed at least 12 people; Pakistan says 19 militants died. The UN mission reported at least eight civilians killed, including children.",
+     "Tensions rose after a 4 December attack on a mine in Balochistan."
+    ]
+   },
+   "region": "দক্ষিণ এশিয়া",
+   "country": "আফগানিস্তান-পাকিস্তান",
+   "img": "assets/img/th/afghan-pak-strike.jpg"
+  },
+  {
+   "id": "data-centre-attack",
+   "cat": "tech",
+   "date": "2026-12-24",
+   "src": [
+    "বিডিনিউজ টোয়েন্টিফোর",
+    "https://bangla.bdnews24.com/bangladesh/89th0y1k9v"
+   ],
+   "bn": {
+    "t": "জাতীয় ডেটা সেন্টারে সাইবার হামলা: ২৯ মাস আগে ধরা পড়া দুর্বলতাই ছিল প্রবেশপথ",
+    "s": "আর্থিক বা ব্যক্তিগত তথ্য চুরির স্পষ্ট প্রমাণ মেলেনি, তদন্ত চলছে",
+    "b": [
+     "জাতীয় ডেটা সেন্টারে সাইবার হামলা হয়েছে এমন এক সফটওয়্যার দুর্বলতা দিয়ে, যা প্রায় ২৯ মাস আগে ২০২৪ সালের জুলাইয়ে চিহ্নিত হয়েছিল। সরকারি এক প্রতিবেদনে এ তথ্য উঠে এসেছে।",
+     "গত ৩০ নভেম্বর বাংলাদেশ কৃষি গবেষণা কাউন্সিলের একটি সফটওয়্যারের দুর্বলতা কাজে লাগিয়ে হ্যাকাররা একটি সার্ভারে ঢোকে, পরে তা অন্য সংস্থায় ছড়ায়। কর্মকর্তারা বলছেন, প্রথম সংক্রমণ এসেছিল একটি সরকারি দপ্তরের কম্পিউটারে ইমেইলের মাধ্যমে।",
+     "তদন্তে প্রায় ৪২৮টি আইপি ঠিকানা ক্ষতিগ্রস্ত হতে পারে বলে দেখা গেছে; হামলার সঙ্গে যুক্ত ৫ হাজার ৭২১টি আইপি বন্ধ করা হয়েছে। একটি সংস্থার দুটি ওয়েব নোড দিয়ে প্রায় ৩০ হাজার অবৈধ জুয়ার পাতা দেখানো হয়। ৭২টি সার্ভার পরিষ্কার বা নতুন করে তৈরি করা হয়েছে।",
+     "বেতন, পেনশন ও হিসাবের মতো ব্যবস্থাগুলো আক্রান্ত হয়নি বলে জানানো হয়েছে। আর্থিক বা ব্যক্তিগত তথ্য চুরির স্পষ্ট প্রমাণ এখনো মেলেনি, তবে অননুমোদিত প্রবেশের চেষ্টা চলছে বলে জানিয়েছে ই-গভ সার্ট।",
+     "এদিকে ডাক, টেলিযোগাযোগ ও তথ্যপ্রযুক্তি মন্ত্রী ফকির মাহবুব আনাম মঙ্গলবার জানিয়েছেন, কৃত্রিম বুদ্ধিমত্তা ব্যবহার করে চালানো সাইবার হামলায় দেশের তিনটি ব্যাংক থেকে এ পর্যন্ত ৪৮ লাখ টাকা খোয়া গেছে; অর্থ দেশের ভেতরেই লেনদেন হয়েছে। সাইবার ঝুঁকি মোকাবিলায় প্রতিষ্ঠান, বিশেষজ্ঞ ও সাধারণ ব্যবহারকারীদের সম্মিলিত সচেতনতার ওপর জোর দেন তিনি (সূত্র: যমুনা টিভি)।"
+    ]
+   },
+   "en": {
+    "t": "National Data Centre attack came through a flaw flagged 29 months earlier",
+    "s": "No clear evidence yet of financial or personal data theft",
+    "b": [
+     "The cyber attack on the National Data Centre exploited a software flaw first flagged in July 2024, a government report says.",
+     "Hackers entered a server on 30 November via software used by the Bangladesh Agricultural Research Council, then spread; the first infection came by email.",
+     "About 428 IP addresses may be affected and 5,721 linked IPs were blocked; 72 servers were cleaned or rebuilt.",
+     "Payroll and pension systems were not compromised, officials say; attempts at unauthorised access continue."
+    ]
+   },
+   "img": "assets/img/th/data-centre-attack.jpg"
+  },
+  {
+   "id": "ronaldo-992",
+   "cat": "sports",
+   "date": "2026-12-24",
+   "src": [
+    "বিডিনিউজ টোয়েন্টিফোর",
+    "https://bangla.bdnews24.com/sport/d6581yewwh"
+   ],
+   "bn": {
+    "t": "রোনালদোর গোলে সৌদি সুপার কাপ জিতল আল নাসর, ক্যারিয়ারে গোল এখন ৯৯২",
+    "s": "হাজার গোল থেকে আর আট গোল দূরে ৪১ বছর বয়সী তারকা",
+    "b": [
+     "সৌদি সুপার কাপের ফাইনালে আল আহলিকে ৩-১ গোলে হারিয়ে শিরোপা জিতেছে আল নাসর। বুধবারের ম্যাচে পেনাল্টি থেকে একটি গোল করেছেন ক্রিস্তিয়ানো রোনালদো।",
+     "নবম মিনিটে আল গামদির গোলে এগিয়ে যায় আল নাসর। ৫৯ মিনিটে পেনাল্টিতে সমতা ফেরায় আল আহলি। ৭২ মিনিটে পেনাল্টি থেকে দলকে আবার এগিয়ে নেন রোনালদো, আর শেষ বাঁশির দুই মিনিট আগে ব্যবধান বাড়ান সাদিও মানে।",
+     "এই গোলে ক্লাব ও জাতীয় দল মিলিয়ে রোনালদোর গোল দাঁড়াল ৯৯২টিতে। এটি তাঁর ক্যারিয়ারের ৩৭তম প্রতিযোগিতামূলক শিরোপা, আল নাসরের হয়ে দ্বিতীয়। গোলের কিছুক্ষণ পর পেশিতে সামান্য চোট নিয়ে মাঠ ছাড়লেও শিরোপা উদযাপনে ছিলেন তিনি।"
+    ]
+   },
+   "en": {
+    "t": "Ronaldo scores as Al Nassr win Saudi Super Cup; career goals now 992",
+    "s": "The 41-year-old is eight goals short of 1,000",
+    "b": [
+     "Al Nassr beat Al Ahli 3-1 in the Saudi Super Cup final on Wednesday, with Cristiano Ronaldo scoring from the spot.",
+     "Al Ghamdi opened the scoring in the ninth minute, Al Ahli levelled from a penalty, Ronaldo restored the lead in the 72nd minute and Sadio Mané sealed it late.",
+     "Ronaldo now has 992 goals for club and country and his 37th competitive trophy."
+    ]
+   },
+   "country": "সৌদি আরব",
+   "img": "assets/img/th/ronaldo-992.jpg"
+  },
+  {
+   "id": "prayer-times-1224",
+   "cat": "islam",
+   "date": "2026-12-24",
+   "time": "ভোর ৫টা",
+   "src": [
+    "ঢাকা পোস্ট (ইসলামিক ফাউন্ডেশন)",
+    "https://www.dhakapost.com/religion/507595"
+   ],
+   "bn": {
+    "t": "আজকের নামাজের সময়সূচি: বৃহস্পতিবার, ২৪ ডিসেম্বর ২০২৬",
+    "s": "৯ পৌষ ১৪৩৩ বঙ্গাব্দ, ১৪ রজব ১৪৪৮ হিজরি",
+    "b": [
+     "আজ বৃহস্পতিবার, ২৪ ডিসেম্বর ২০২৬ খ্রিস্টাব্দ; ৯ পৌষ ১৪৩৩ বঙ্গাব্দ এবং ১৪ রজব ১৪৪৮ হিজরি। ইসলামিক ফাউন্ডেশনের প্রকাশিত সূচি অনুযায়ী ঢাকা ও পার্শ্ববর্তী এলাকার নামাজের সময় নির্ধারিত হয়।",
+     "বিভাগীয় শহরে সময় মেলাতে ঢাকার সময়ের সঙ্গে চট্টগ্রামে ৫ মিনিট, সিলেটে ৬ মিনিট, খুলনায় ৩ মিনিট, রাজশাহীতে ৭ মিনিট, রংপুরে ৮ মিনিট এবং বরিশালে ১ মিনিট যোগ-বিয়োগ করতে হবে। কুড়িগ্রামসহ রংপুর বিভাগের পাঠকেরা রংপুরের হিসাব অনুসরণ করবেন।",
+     "হাদিসে এসেছে, কেয়ামতের দিন বান্দার আমলের মধ্যে সবার আগে নামাজের হিসাব নেওয়া হবে (আবু দাউদ ৮৬৪, তিরমিজি ৪১৩)। তাই সময়মতো ও জামাতের সঙ্গে নামাজ আদায়ের প্রতি যত্নবান হওয়ার আহ্বান জানান আলেমরা।"
+    ]
+   },
+   "en": {
+    "t": "Prayer times: Thursday, 24 December 2026",
+    "s": "14 Rajab 1448 AH",
+    "b": [
+     "Islamic Foundation timetable for Dhaka. Adjust for divisional cities: Chattogram 5 min, Sylhet 6, Khulna 3, Rajshahi 7, Rangpur 8, Barishal 1."
+    ]
+   },
+   "img": "assets/img/th/prayer-times-1224.jpg"
+  },
+  {
+   "id": "ramadan-50-days",
+   "cat": "islam",
+   "date": "2026-12-24",
+   "src": [
+    "ঢাকা পোস্ট",
+    "https://www.dhakapost.com/religion/506720"
+   ],
+   "bn": {
+    "t": "রমজান শুরু হতে বাকি ৫০ দিনেরও কম, সম্ভাব্য প্রথম রোজা ৯ ফেব্রুয়ারি",
+    "s": "ঈদুল ফিতর হতে পারে ৯ বা ১০ মার্চ",
+    "b": [
+     "পবিত্র রমজান মাস শুরু হতে আর ৫০ দিনেরও কম সময় বাকি। এখন চলছে ১৪৪৮ হিজরির রজব মাস। চাঁদ দেখা সাপেক্ষে ২০২৭ সালের রমজান শুরু হতে পারে ফেব্রুয়ারির প্রথম সপ্তাহেই।",
+     "সৌদি আরবের উম্মুল কুরা ক্যালেন্ডার অনুযায়ী, সেখানে রমজান শুরুর সম্ভাব্য তারিখ ৮ ফেব্রুয়ারি। বাংলাদেশসহ কয়েকটি দেশে এক দিন পর, ৯ ফেব্রুয়ারি প্রথম রোজা হতে পারে। চাঁদ দেখার পর রাতেই শুরু হবে তারাবিহ।",
+     "জ্যোতির্বিজ্ঞানীদের হিসাবে রমজান ২৯ বা ৩০ দিনের হলে ৯ অথবা ১০ মার্চ ঈদুল ফিতর হতে পারে। তবে চূড়ান্ত তারিখ চাঁদ দেখার ভিত্তিতেই ঘোষণা করা হবে।",
+     "রজব ও শাবান মাসকে রমজানের প্রস্তুতির সময় হিসেবে দেখেন আলেমরা। এখন থেকেই নফল রোজা, কুরআন তিলাওয়াত ও দোয়ার অভ্যাস গড়ে তোলার পরামর্শ দেন তাঁরা।"
+    ]
+   },
+   "en": {
+    "t": "Less than 50 days to Ramadan; first fast likely on 9 February",
+    "s": "Eid al-Fitr may fall on 9 or 10 March",
+    "b": [
+     "Ramadan 1448 is expected to begin in the first week of February, subject to moon sighting. Saudi Arabia's Umm al-Qura calendar gives 8 February; Bangladesh may start a day later, on 9 February.",
+     "Eid al-Fitr could fall on 9 or 10 March."
+    ]
+   },
+   "img": "assets/img/th/ramadan-50-days.jpg"
+  },
+  {
+   "id": "us-mosque-imam",
+   "cat": "islam",
+   "region": "আমেরিকা",
+   "country": "যুক্তরাষ্ট্র",
+   "date": "2026-12-24",
+   "src": [
+    "যমুনা টিভি",
+    "https://www.jamuna.tv/international/670183"
+   ],
+   "bn": {
+    "t": "যুক্তরাষ্ট্রে একের পর এক মসজিদে হামলা, নিরাপত্তা নিয়ে উদ্বেগ মুসলিম সম্প্রদায়ের",
+    "s": "মিলওয়াকির মসজিদে হামলায় শহীদ তরুণ নিরাপত্তাকর্মী; কাঁধে রাইফেল নিয়ে খুতবা দিয়ে আলোচনায় বাল্টিমোরের ইমাম",
+    "b": [
+     "যুক্তরাষ্ট্রে সাম্প্রতিক মাসগুলোতে বিভিন্ন মসজিদে হামলার ঘটনায় মুসলিম সম্প্রদায়ের মধ্যে নিরাপত্তাহীনতা বাড়ছে। গত ১১ ডিসেম্বর উইসকনসিনের মিলওয়াকিতে একটি ইসলামিক দাওয়াহ সেন্টারের বাইরে বন্দুক হামলায় মসজিদের ২১ বছর বয়সী স্বেচ্ছাসেবী নিরাপত্তাকর্মী ডাউড অ্যালস্টন নিহত হন।",
+     "পুলিশ জানায়, ১৯ বছর বয়সী হামলাকারী সামরিক পোশাক পরে গুলি চালায় এবং মসজিদের আরেক নিরাপত্তাকর্মীর গুলিতে সে-ও নিহত হয়। হামলাকারীকে মসজিদে ঢুকতে না দেওয়ায় নিরাপত্তাকর্মীদের সাহসিকতার প্রশংসা করেছে পুলিশ; তাদের মতে এতে বড় বিপর্যয় এড়ানো গেছে। হামলার আগে চরম ডানপন্থী ষড়যন্ত্রতত্ত্বে ভরা একটি ইশতেহার প্রকাশ করেছিল সে।",
+     "এ পরিস্থিতিতে মেরিল্যান্ডের বাল্টিমোরের ঐতিহাসিক মসজিদ উল হকের ইমাম মুস্তফা ব্রেন্ট কাঁধে লাইসেন্স করা রাইফেল ঝুলিয়ে জুমার খুতবা দেন। ভিডিওটি ছড়িয়ে পড়লে আলোচনা শুরু হয়।",
+     "ব্রিটিশ দৈনিক দ্য টেলিগ্রাফকে ইমাম ব্রেন্ট বলেন, এটি শক্তি প্রদর্শন বা সহিংসতার আহ্বান নয়; সংবিধানে সব নাগরিকের যে আত্মরক্ষার অধিকার আছে, মুসলিম আমেরিকানরাও যে তার অংশ, সেটিই তিনি মনে করিয়ে দিতে চেয়েছেন। তাঁর মতে, ধারাবাহিক হামলা দেশটির মুসলমানদের মনে গভীর ক্ষত তৈরি করেছে।"
+    ]
+   },
+   "en": {
+    "t": "Mosque attacks leave US Muslims worried about safety",
+    "s": "A young mosque guard killed in Milwaukee; a Baltimore imam's unusual sermon draws attention",
+    "b": [
+     "A 21-year-old volunteer guard, Dawud Alston, was killed when a gunman attacked an Islamic dawah centre in Milwaukee on 11 December; police credited the guards with preventing a bigger tragedy.",
+     "In Baltimore, Imam Mustafa Brent of Masjid ul-Haqq gave the Friday sermon with a licensed rifle on his shoulder, saying it was not a show of force but a reminder that Muslim Americans share the constitutional right to self-defence."
+    ]
+   },
+   "img": "assets/img/th/us-mosque-imam.jpg"
+  },
+  {
+   "id": "pakistan-janaza-blast",
+   "cat": "world",
+   "region": "দক্ষিণ এশিয়া",
+   "country": "পাকিস্তান",
+   "date": "2026-12-24",
+   "src": [
+    "যমুনা টিভি, ঢাকা পোস্ট",
+    "https://www.dhakapost.com/international/507732"
+   ],
+   "bn": {
+    "t": "পাকিস্তানে জানাজার নামাজে আত্মঘাতী হামলা, নিহত অন্তত ২৭",
+    "s": "খাইবার জেলার কাম্বার খেল এলাকায় বিস্ফোরণ, আহত ৫২",
+    "b": [
+     "পাকিস্তানের খাইবার পাখতুনখোয়া প্রদেশে একটি জানাজার নামাজ চলাকালে আত্মঘাতী বোমা হামলায় অন্তত ২৭ জন নিহত হয়েছেন। আহত হয়েছেন ৫২ জন, যাঁদের কয়েকজনের অবস্থা আশঙ্কাজনক। বৃহস্পতিবার খাইবার জেলার কাম্বার খেল এলাকায় এ হামলা হয়।",
+     "প্রাদেশিক সরকারের মুখপাত্র মাহমুদ জান বাবর বার্তা সংস্থা এএফপিকে হতাহতের সংখ্যা নিশ্চিত করেছেন। আহতদের অনেককে পেশোয়ারের হায়াতাবাদ মেডিকেল কমপ্লেক্সে নেওয়া হয়েছে। স্থানীয় সাংবাদিকদের ভিডিওতে বিস্ফোরণের পর গুলির শব্দও শোনা গেছে।",
+     "এখন পর্যন্ত কোনো গোষ্ঠী হামলার দায় স্বীকার করেনি। পাকিস্তানের স্বরাষ্ট্রমন্ত্রী মহসিন নাকভি জানাজার মতো পবিত্র সময়ে এই হামলাকে বর্বরতা বলে নিন্দা জানিয়েছেন। প্রাদেশিক গভর্নর আহতদের চিকিৎসা নিশ্চিত করার নির্দেশ দিয়েছেন।"
+    ]
+   },
+   "en": {
+    "t": "Suicide attack at funeral prayer in Pakistan kills at least 27",
+    "s": "Blast in Khyber district; 52 injured",
+    "b": [
+     "At least 27 people were killed and 52 injured when a suicide bomber struck a funeral prayer in Kambar Khel, Khyber district, Khyber Pakhtunkhwa, on Thursday, a provincial spokesman told AFP.",
+     "No group has claimed responsibility. Interior Minister Mohsin Naqvi condemned the attack."
+    ]
+   },
+   "img": "assets/img/th/pakistan-janaza-blast.jpg"
+  },
+  {
+   "id": "hormuz-tankers",
+   "cat": "world",
+   "region": "মধ্যপ্রাচ্য",
+   "country": "ইরান",
+   "date": "2026-12-24",
+   "src": [
+    "ঢাকা পোস্ট",
+    "https://www.dhakapost.com/international/507755"
+   ],
+   "bn": {
+    "t": "হরমুজ প্রণালিতে মাইনের আঘাতে আরও চার তেল ট্যাংকারে আগুন",
+    "s": "ইরান বলছে, নির্ধারিত শর্ত না মানায় নিষিদ্ধ এলাকায় ঢুকে বিপদে পড়েছে জাহাজগুলো",
+    "b": [
+     "বৈশ্বিক জ্বালানি বাণিজ্যের গুরুত্বপূর্ণ জলপথ হরমুজ প্রণালিতে সামুদ্রিক মাইনের আঘাতে আরও চারটি তেল ট্যাংকারে আগুন লেগেছে। বুধবার সন্ধ্যা থেকে বৃহস্পতিবার সকালের মধ্যে প্রণালির পূর্বাঞ্চলে এ ঘটনা ঘটে বলে জানিয়েছে ইরানের সেনাবাহিনী।",
+     "তেহরানের দাবি, ট্যাংকারগুলো হরমুজ দিয়ে চলাচলের জন্য ইরানের নির্ধারিত শর্ত উপেক্ষা করে একটি নিষিদ্ধ এলাকা দিয়ে যাচ্ছিল। ইরানের হিসাবে গত দুই দিনে পূর্ব হরমুজ ও পশ্চিম ওমান উপসাগরে এমন ১১টি নৌযান ক্ষতিগ্রস্ত হয়েছে। ইরানি গণমাধ্যম জানিয়েছে, ওমান উপকূলের কাছে একটি ঘটনায় অন্তত একজন নিহত ও চারজন আহত হয়েছেন।",
+     "এদিকে বৃহস্পতিবার ভোরে প্রণালিতে যুক্তরাষ্ট্রের চতুর্থ একটি মনুষ্যবিহীন নৌযান ধ্বংসের দাবি করেছে ইরানের রেভল্যুশনারি গার্ড। ইরাক সরকারও বুধবার তাদের জলসীমায় তিনটি ট্যাংকারে ড্রোন হামলার কথা জানিয়েছে। এসব ঘটনায় বিশ্ববাজারে জ্বালানি সরবরাহ নিয়ে উদ্বেগ বাড়ছে।"
+    ]
+   },
+   "en": {
+    "t": "Four more oil tankers catch fire after hitting mines in the Strait of Hormuz",
+    "s": "Iran says the ships ignored its transit conditions",
+    "b": [
+     "Four tankers caught fire after striking sea mines in the eastern Strait of Hormuz overnight, Iran's military said, bringing to 11 the vessels hit in two days.",
+     "The IRGC also claimed to have destroyed a fourth US unmanned vessel; Iraq reported drone strikes on three tankers in its waters."
+    ]
+   },
+   "img": "assets/img/th/hormuz-tankers.jpg"
+  },
+  {
+   "id": "us-china-truce",
+   "cat": "world",
+   "region": "আমেরিকা",
+   "country": "যুক্তরাষ্ট্র-চীন",
+   "date": "2026-12-24",
+   "src": [
+    "যমুনা টিভি (বিবিসি)",
+    "https://www.jamuna.tv/international/670280"
+   ],
+   "bn": {
+    "t": "যুক্তরাষ্ট্র-চীন বাণিজ্য যুদ্ধবিরতির মেয়াদ বাড়ল আরও ছয় মাস",
+    "s": "২০২৫ সালের চুক্তি এখন কার্যকর থাকবে অন্তত ১০ জুলাই পর্যন্ত",
+    "b": [
+     "যুক্তরাষ্ট্র ও চীন তাদের বাণিজ্য যুদ্ধবিরতির মেয়াদ আরও ছয় মাস বাড়াতে সম্মত হয়েছে। বুধবার এক যৌথ বিবৃতিতে মার্কিন অর্থমন্ত্রী স্কট বেসেন্ট ও বাণিজ্য প্রতিনিধি জেমিসন গ্রিয়ার এ কথা জানান।",
+     "তাঁদের মতে, এতে অর্থনীতিতে অস্থিরতা এড়ানো যাবে এবং গুরুত্বপূর্ণ শিল্প খাত পুনরুদ্ধারের সুযোগ তৈরি হবে। প্রেসিডেন্ট ডোনাল্ড ট্রাম্প বলেছেন, চীন যুক্তরাষ্ট্রের সবচেয়ে বড় ক্রেতা এবং এই সিদ্ধান্ত মার্কিন কৃষকদের জন্যও ইতিবাচক।",
+     "২০২৫ সালের অক্টোবরে দক্ষিণ কোরিয়ায় হওয়া চুক্তিতে দুই দেশ পরস্পরের পণ্যে শুল্ক কমায় এবং কিছু রপ্তানি নিষেধাজ্ঞা তুলে নেয়। তবে উন্নত চিপ রপ্তানিতে কড়াকড়ি বাড়ানোর একটি প্রস্তাব নিয়ে দুই দেশের মধ্যে টানাপোড়েন রয়ে গেছে।"
+    ]
+   },
+   "en": {
+    "t": "US and China extend trade truce by six months",
+    "s": "The 2025 deal now runs until at least 10 July",
+    "b": [
+     "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension on Wednesday. The October 2025 deal cut tariffs and lifted some export curbs."
+    ]
+   },
+   "img": "assets/img/th/us-china-truce.jpg"
+  },
+  {
+   "id": "vitamin-a-campaign",
+   "cat": "health",
+   "date": "2026-12-24",
+   "src": [
+    "যমুনা টিভি",
+    "https://www.jamuna.tv/national/670313"
+   ],
+   "bn": {
+    "t": "সারা দেশে ভিটামিন ‘এ’ প্লাস ক্যাম্পেইনের দ্বিতীয় রাউন্ড ২৯ ডিসেম্বর",
+    "s": "৬-১১ মাসের শিশুদের নীল, ১২-৫৯ মাসের শিশুদের লাল ক্যাপসুল",
+    "b": [
+     "আগামী ২৯ ডিসেম্বর সারা দেশে জাতীয় ভিটামিন ‘এ’ প্লাস ক্যাম্পেইনের দ্বিতীয় রাউন্ড অনুষ্ঠিত হবে। সকাল ৮টা থেকে বিকেল ৪টা পর্যন্ত নির্ধারিত কেন্দ্রগুলোতে শিশুদের ক্যাপসুল খাওয়ানো হবে।",
+     "ছয় থেকে ১১ মাস বয়সী শিশুদের নীল রঙের এবং ১২ থেকে ৫৯ মাস বয়সী শিশুদের লাল রঙের ক্যাপসুল দেওয়া হবে। ছয় মাসের কম ও পাঁচ বছরের বেশি বয়সী শিশুরা এই কর্মসূচির আওতায় নেই।",
+     "শুধু ঢাকা জেলাতেই ১ হাজার ৭৪৩টি কেন্দ্রে ৫ লাখ ৫২ হাজার ৩২৭ শিশুকে ক্যাপসুল খাওয়ানোর লক্ষ্য রয়েছে বলে জানিয়েছেন সিভিল সার্জন ডা. মো. জাকারিয়া মাহমুদ। শিশুর সুস্থ বৃদ্ধি ও রোগ প্রতিরোধ ক্ষমতা বাড়াতে নির্ধারিত দিনে সন্তানকে কেন্দ্রে আনার আহ্বান জানানো হয়েছে।"
+    ]
+   },
+   "en": {
+    "t": "Second round of the Vitamin A Plus campaign on 29 December",
+    "s": "Blue capsules for 6–11 months, red for 12–59 months",
+    "b": [
+     "Children aged 6–59 months will receive vitamin A capsules at centres nationwide from 8am to 4pm on 29 December."
+    ]
+   },
+   "img": "assets/img/th/vitamin-a-campaign.jpg"
+  },
+  {
+   "id": "dengue-1224",
+   "cat": "health",
+   "date": "2026-12-24",
+   "src": [
+    "যমুনা টিভি",
+    "https://www.jamuna.tv/health/670308"
+   ],
+   "bn": {
+    "t": "ডেঙ্গুতে মৃত্যুহীন দিন, হাসপাতালে নতুন ভর্তি ২২৫",
+    "s": "চলতি বছর হাসপাতালে ভর্তি প্রায় ১ লাখ ৯৫ হাজার, মৃত্যু ৫৬৫",
+    "b": [
+     "বুধবার সকাল ৮টা থেকে বৃহস্পতিবার সকাল ৮টা পর্যন্ত ২৪ ঘণ্টায় ডেঙ্গুতে দেশে কারও মৃত্যু হয়নি। তবে এ সময়ে নতুন করে ২২৫ জন হাসপাতালে ভর্তি হয়েছেন, যাঁদের সবচেয়ে বেশি ৭০ জন ঢাকা বিভাগে।",
+     "স্বাস্থ্য অধিদপ্তরের তথ্যে, চলতি বছর এ পর্যন্ত ডেঙ্গু নিয়ে হাসপাতালে ভর্তি হয়েছেন ১ লাখ ৯৫ হাজার ১১ জন, মারা গেছেন ৫৬৫ জন। বর্তমানে চিকিৎসাধীন আছেন ১ হাজার ৪৯৫ জন।",
+     "শীতে সংক্রমণ কমলেও বাড়ির আশপাশে জমে থাকা পানি পরিষ্কার রাখা ও মশারি ব্যবহারের পরামর্শ দিচ্ছেন চিকিৎসকেরা।"
+    ]
+   },
+   "en": {
+    "t": "No dengue deaths in 24 hours; 225 hospitalised",
+    "s": "565 deaths so far this year",
+    "b": [
+     "No dengue deaths were reported in the 24 hours to Thursday morning; 225 patients were admitted. This year 195,011 have been hospitalised and 565 have died."
+    ]
+   },
+   "img": "assets/img/th/dengue-1224.jpg"
+  },
+  {
+   "id": "gold-price-up",
+   "cat": "economy",
+   "date": "2026-12-24",
+   "src": [
+    "যমুনা টিভি",
+    "https://www.jamuna.tv/economy/670282"
+   ],
+   "bn": {
+    "t": "দুই দফা কমার পর আবার বাড়ল সোনার দাম, ভরি ২ লাখ ২ হাজার টাকা ছাড়াল",
+    "s": "২২ ক্যারেটে ভরিতে বেড়েছে ১ হাজার ৬৫৪ টাকা",
+    "b": [
+     "স্থানীয় বাজারে তেজাবি সোনার দাম বাড়ায় নতুন দাম ঘোষণা করেছে বাংলাদেশ জুয়েলার্স অ্যাসোসিয়েশন (বাজুস)। বৃহস্পতিবার থেকেই নতুন দাম কার্যকর হয়েছে।",
+     "নতুন দামে ২২ ক্যারেটের হলমার্ক করা সোনার প্রতি ভরি ২ লাখ ২ হাজার ৭৮ টাকা, অর্থাৎ ভরিতে বেড়েছে ১ হাজার ৬৫৪ টাকা। ২১ ক্যারেটের প্রতি ভরি ১ লাখ ৯২ হাজার ৯৮০ টাকা, ১৮ ক্যারেট ১ লাখ ৬৫ হাজার ৮০৩ টাকা এবং সনাতন পদ্ধতির সোনা ১ লাখ ৩৫ হাজার ১২৭ টাকা।",
+     "এর আগে ১৯ থেকে ২২ ডিসেম্বরের মধ্যে দুই দফায় সোনার দাম কমানো হয়েছিল। ২২ ডিসেম্বর ২২ ক্যারেটের ভরি ছিল ২ লাখ ৪২৪ টাকা।"
+    ]
+   },
+   "en": {
+    "t": "Gold price rises again after two cuts",
+    "s": "22-carat now Tk 202,078 per bhori",
+    "b": [
+     "The Bangladesh Jewellers Association raised the price of 22-carat hallmarked gold by Tk 1,654 per bhori to Tk 202,078, effective Thursday."
+    ]
+   },
+   "img": "assets/img/th/gold-price-up.jpg"
+  },
+  {
+   "id": "ecnec-14-projects",
+   "cat": "economy",
+   "date": "2026-12-22",
+   "src": [
+    "যমুনা টিভি",
+    "https://www.jamuna.tv/national/670210"
+   ],
+   "bn": {
+    "t": "একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন",
+    "s": "গ্রামীণ অবকাঠামো, নদী ব্যবস্থাপনা, গ্যাস অনুসন্ধান ও বুয়েটের উন্নয়নে জোর",
+    "b": [
+     "প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে মঙ্গলবার সচিবালয়ে জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটির (একনেক) সভায় ১৪ হাজার ৩২ কোটি টাকা ব্যয়ে ১৪টি প্রকল্প অনুমোদন দেওয়া হয়েছে। এর মধ্যে নতুন প্রকল্প ৯টি, সংশোধিত ৫টি।",
+     "সরকারি তহবিল থেকে আসবে প্রায় ১২ হাজার কোটি টাকা, বৈদেশিক ঋণ থেকে ১ হাজার ৬৪৯ কোটি এবং বাস্তবায়নকারী সংস্থার নিজস্ব তহবিল থেকে ৩৮৪ কোটি টাকা। অনুমোদিত প্রকল্পের ছয়টি সড়ক, সেতু ও অবকাঠামো উন্নয়নের; খুলনা, দিনাজপুর, মাদারীপুর-শরীয়তপুরের গ্রামীণ সড়ক এবং ঢাকা দক্ষিণ সিটির নতুন ১৮টি ওয়ার্ডের সড়ক-নালা এর মধ্যে রয়েছে।",
+     "পানিসম্পদ খাতে নদী ব্যবস্থাপনা, চাঁদপুর সেচ প্রকল্প পুনর্বাসন ও নোয়াখালীর উড়িরচরে ক্রস ড্যাম প্রকল্প পাস হয়েছে। নোয়াখালীতে তিনটি গ্যাস অনুসন্ধান কূপ খনন এবং বুয়েটের গবেষণাগার ও ছাত্রাবাস উন্নয়নে ১ হাজার ৫৫১ কোটি টাকার প্রকল্পও অনুমোদন পেয়েছে। পরিকল্পনা প্রতিমন্ত্রী জোনায়েদ আবদুর রহিম সাকী সাংবাদিকদের এসব তথ্য জানান।"
+    ]
+   },
+   "en": {
+    "t": "ECNEC approves 14 projects worth Tk 14,032 crore",
+    "s": "Focus on rural roads, rivers, gas exploration and BUET",
+    "b": [
+     "The ECNEC meeting chaired by Prime Minister Tarique Rahman on Tuesday approved 14 projects, including rural roads, river management, three gas exploration wells in Noakhali and a Tk 1,551 crore BUET upgrade."
+    ]
+   },
+   "img": "assets/img/th/ecnec-14-projects.jpg"
+  },
+  {
+   "id": "rajuk-24-days",
+   "cat": "economy",
+   "date": "2026-12-24",
+   "src": [
+    "যমুনা টিভি",
+    "https://www.jamuna.tv/economy/670298"
+   ],
+   "bn": {
+    "t": "সব কাগজ ঠিক থাকলে ২৪ কর্মদিবসে ভবনের নকশা অনুমোদন দেবে রাজউক",
+    "s": "জুনের মধ্যে রাজউক ডিজিটাল করার লক্ষ্য: গৃহায়ণ ও গণপূর্তমন্ত্রী",
+    "b": [
+     "প্রয়োজনীয় সব তথ্য জমা দিলে ২৪ কর্মদিবসের মধ্যে ভবনের নকশা অনুমোদন দেবে রাজধানী উন্নয়ন কর্তৃপক্ষ (রাজউক)। বৃহস্পতিবার ঢাকায় রিহ্যাব মেলার উদ্বোধনী অনুষ্ঠানে গৃহায়ণ ও গণপূর্তমন্ত্রী জাকারিয়া তাহের এ কথা জানান।",
+     "তিনি বলেন, আগামী জুনের মধ্যে প্রতিষ্ঠানটিকে পুরোপুরি ডিজিটাল করার লক্ষ্য ঠিক করা হয়েছে, যাতে সেবাপ্রার্থীরা হয়রানির শিকার না হন।",
+     "একই অনুষ্ঠানে গৃহায়ণ ও গণপূর্ত প্রতিমন্ত্রী আহম্মদ সোহেল মনজুর নিম্ন ও মধ্যম আয়ের মানুষের জন্য জেলা ও বিভাগীয় পর্যায়ে স্বল্পমূল্যের আবাসন গড়ার আহ্বান জানান। নকশা না মেনে ভবন নির্মাণ করলে ব্যবস্থা নেওয়ার হুঁশিয়ারিও দেন তিনি।"
+    ]
+   },
+   "en": {
+    "t": "RAJUK to approve building designs within 24 working days",
+    "s": "Full digitisation targeted by June",
+    "b": [
+     "Housing and Public Works Minister Zakaria Taher announced the target at the REHAB Fair on Thursday."
+    ]
+   },
+   "img": "assets/img/th/rajuk-24-days.jpg"
+  },
+  {
+   "id": "kishoreganj3-byelection",
+   "cat": "politics",
+   "date": "2026-12-22",
+   "src": [
+    "যমুনা টিভি",
+    "https://www.jamuna.tv/politics/670214"
+   ],
+   "bn": {
+    "t": "কিশোরগঞ্জ-৩ উপনির্বাচন ১০ জানুয়ারি, ভোটের দিন সাধারণ ছুটি",
+    "s": "প্রতিদ্বন্দ্বিতায় চার প্রার্থী",
+    "b": [
+     "কিশোরগঞ্জ-৩ আসনের উপনির্বাচন উপলক্ষে ভোটের দিন ১০ জানুয়ারি (রোববার) সংশ্লিষ্ট নির্বাচনী এলাকায় সাধারণ ছুটি ঘোষণা করেছে সরকার। মঙ্গলবার জনপ্রশাসন মন্ত্রণালয় এ বিষয়ে প্রজ্ঞাপন জারি করে।",
+     "অসুস্থতার কারণ দেখিয়ে আসনটির ৮৬ বছর বয়সী সংসদ সদস্য ওসমান ফারুক পদত্যাগ করলে ১৭ নভেম্বর আসনটি শূন্য ঘোষণা করা হয়। ২৫ নভেম্বর নির্বাচন কমিশন উপনির্বাচনের তফসিল ঘোষণা করে।",
+     "এ উপনির্বাচনে চারজন প্রার্থী প্রতিদ্বন্দ্বিতা করছেন: বিএনপির সাইফুল ইসলাম সুমন (ধানের শীষ), বাংলাদেশ জামায়াতে ইসলামীর ডা. কর্নেল (অব.) জেহাদ খান (দাঁড়িপাল্লা), ইসলামী আন্দোলন বাংলাদেশের হাফেজ আলমগীর হোসাইন (হাতপাখা) এবং বাংলাদেশ খেলাফত মজলিসের মাওলানা ফজলুর রহমান (রিকশা)।"
+    ]
+   },
+   "en": {
+    "t": "Kishoreganj-3 by-election on 10 January; public holiday on polling day",
+    "s": "Four candidates in the race",
+    "b": [
+     "The seat fell vacant after MP Osman Faruk resigned. Candidates: Saiful Islam Sumon (BNP), Col (retd) Dr Jehad Khan (Jamaat), Hafez Alamgir Hossain (Islami Andolan) and Maulana Fazlur Rahman (Khelafat Majlis)."
+    ]
+   },
+   "img": "assets/img/th/kishoreganj3-byelection.jpg"
+  },
+  {
+   "id": "ctg-port-record",
+   "cat": "economy",
+   "date": "2026-12-24",
+   "src": [
+    "ঢাকা পোস্ট",
+    "https://www.dhakapost.com/national/507794"
+   ],
+   "bn": {
+    "t": "বছর শেষের আট দিন আগেই কনটেইনার হ্যান্ডলিংয়ে নতুন রেকর্ড চট্টগ্রাম বন্দরের",
+    "s": "২৩ ডিসেম্বর পর্যন্ত ৩৪ লাখ ১৮ হাজার ৬০০ টিইইউস",
+    "b": [
+     "চলতি বছর নানা আন্দোলন ও কর্মবিরতির মধ্যেও কনটেইনার হ্যান্ডলিংয়ে নতুন মাইলফলক ছুঁয়েছে দেশের প্রধান সমুদ্রবন্দর চট্টগ্রাম। ২৩ ডিসেম্বর পর্যন্ত বন্দরে ৩৪ লাখ ১৮ হাজার ৬০০ টিইইউস কনটেইনার হ্যান্ডলিং হয়েছে, যা গোটা ২০২৫ সালের চেয়ে ৯ হাজার ৫৩১ টিইইউস বেশি।",
+     "চলতি বছর টার্মিনাল পর্যায়েও রেকর্ড হয়েছে। ৬ ডিসেম্বর নিউমুরিং কনটেইনার টার্মিনালে এক দিনে ৫ হাজার ৯৬৩ টিইইউস কনটেইনার হ্যান্ডলিং করা হয়।",
+     "বন্দর কর্তৃপক্ষের সচিব সৈয়দ রেফায়েত হামিম বলেন, দেশের আমদানি-রপ্তানির প্রধান প্রবেশদ্বার হিসেবে এই প্রবৃদ্ধি বৈদেশিক বাণিজ্যের ক্রমবর্ধমান গতির প্রতিফলন। তবে অর্থনীতিবিদরা মনে করিয়ে দিচ্ছেন, কনটেইনারের হিসাবে আমদানি, রপ্তানি ও খালি কনটেইনার সবই থাকে; তাই প্রকৃত বাণিজ্য বুঝতে রপ্তানি আয় ও আমদানি ব্যয়ও দেখতে হবে।"
+    ]
+   },
+   "en": {
+    "t": "Chattogram port sets a container-handling record eight days before year-end",
+    "s": "3.42 million TEUs by 23 December",
+    "b": [
+     "The port handled 3,418,600 TEUs by 23 December, beating the full-year 2025 total by 9,531 TEUs."
+    ]
+   },
+   "img": "assets/img/th/ctg-port-record.jpg"
+  },
+  {
+   "id": "mustafiz-bbl",
+   "cat": "sports",
+   "date": "2026-12-24",
+   "src": [
+    "যমুনা টিভি",
+    "https://www.jamuna.tv/sports/670314"
+   ],
+   "bn": {
+    "t": "বিগ ব্যাশে মোস্তাফিজ-রিশাদের লড়াইয়ে শেষ হাসি ফিজের",
+    "s": "অভিষেকে উইকেট পেলেন মোস্তাফিজ, জিতল মেলবোর্ন রেনেগেডস",
+    "b": [
+     "অস্ট্রেলিয়ার বিগ ব্যাশ লিগে প্রথমবার মুখোমুখি হলেন বাংলাদেশের দুই ক্রিকেটার মোস্তাফিজুর রহমান ও রিশাদ হোসেন। বৃহস্পতিবার মেলবোর্নের জংশন ওভালে মেলবোর্ন রেনেগেডসের হয়ে অভিষেক হয় মোস্তাফিজের, আর রিশাদ খেলেন হোবার্ট হারিকেনসের হয়ে।",
+     "আগে ব্যাট করে ৮ উইকেটে ১৫৩ রান তোলে হোবার্ট। চার ওভারে ৩২ রান দিয়ে একটি উইকেট নেন মোস্তাফিজ; শেষ ওভারে মাত্র ৫ রান দিয়ে বোল্ড করেন নিক হবসনকে। রিশাদ ব্যাট হাতে ১১ বলে ৯ রান করেন, বল হাতে তিন ওভারে দেন ১৬ রান।",
+     "বৃষ্টিতে রেনেগেডসের লক্ষ্য দাঁড়ায় ১৬ ওভারে ১৩১ রান। জনি বেয়ারস্টোর অপরাজিত ৩৭ রানে সহজেই জয় তুলে নেয় মোস্তাফিজের দল।"
+    ]
+   },
+   "en": {
+    "t": "Mustafizur wins Bangladeshi duel on Big Bash debut",
+    "s": "Melbourne Renegades beat Hobart Hurricanes",
+    "b": [
+     "Mustafizur took 1-32 on debut for the Renegades, who chased a rain-revised 131 against Rishad Hossain's Hobart Hurricanes."
+    ]
+   },
+   "img": "assets/img/th/mustafiz-bbl.jpg"
+  },
+  {
+   "id": "raphinha-record",
+   "cat": "sports",
+   "region": "ইউরোপ",
+   "country": "স্পেন",
+   "date": "2026-12-24",
+   "src": [
+    "যমুনা টিভি",
+    "https://www.jamuna.tv/sports/670316"
+   ],
+   "bn": {
+    "t": "১৭ ম্যাচে ২৪ গোল, মেসির রেকর্ড ভাঙার পথে রাফিনিয়া",
+    "s": "নম্বর নাইন সমস্যার সমাধানও এখন তিনিই",
+    "b": [
+     "চলতি লা লিগা মৌসুমে ১৭ ম্যাচে ২৪ গোল করে আলোচনার কেন্দ্রে বার্সেলোনার ব্রাজিলিয়ান তারকা রাফিনিয়া। ম্যাচপ্রতি তাঁর গোলের গড় প্রায় ১.৪।",
+     "২০১১-১২ মৌসুমে ৩৭ ম্যাচে ৫০ গোল করে লা লিগায় এক মৌসুমে সর্বোচ্চ গোলের রেকর্ড গড়েছিলেন লিওনেল মেসি। এই গতিতে খেললে মৌসুম শেষে রাফিনিয়ার গোল হতে পারে প্রায় ৫৪টি।",
+     "লেভানডভস্কি চলে যাওয়ার পর কোচ হানসি ফ্লিক বাঁ প্রান্তের এই উইঙ্গারকে সেন্টার ফরোয়ার্ড হিসেবে খেলাচ্ছেন। তাঁর নৈপুণ্যে লিগ টেবিলে দ্বিতীয় রিয়াল মাদ্রিদের চেয়ে ৮ পয়েন্টে এগিয়ে আছে বার্সেলোনা।"
+    ]
+   },
+   "en": {
+    "t": "Raphinha on course for Messi's La Liga record",
+    "s": "24 goals in 17 games",
+    "b": [
+     "Messi's record is 50 league goals in 2011-12. Raphinha, now playing as a No. 9 under Hansi Flick, is on pace for about 54."
+    ]
+   },
+   "img": "assets/img/th/raphinha-record.jpg"
+  },
+  {
+   "id": "holiday-list-2027",
+   "cat": "edu",
+   "date": "2026-12-23",
+   "src": [
+    "যমুনা টিভি",
+    "https://www.jamuna.tv/campus/670242"
+   ],
+   "bn": {
+    "t": "২০২৭ শিক্ষাবর্ষে শিক্ষাপ্রতিষ্ঠানের সংশোধিত ছুটির তালিকা প্রকাশ",
+    "s": "রমজান ও ঈদুল ফিতরে ১৮ দিন, ঈদুল আজহায় ১৩ দিন ছুটি",
+    "b": [
+     "সরকারি-বেসরকারি মাধ্যমিক, উচ্চমাধ্যমিক এবং স্নাতক ও স্নাতকোত্তর পর্যায়ের শিক্ষাপ্রতিষ্ঠানের ২০২৭ শিক্ষাবর্ষের সংশোধিত ছুটির তালিকা ও শিক্ষাপঞ্জি প্রকাশ করেছে শিক্ষা মন্ত্রণালয়। সাপ্তাহিক ছুটিসহ মোট ছুটি দাঁড়িয়েছে ৭২ দিনে।",
+     "পবিত্র রমজান, জুমাতুল বিদা, শবে কদর ও ঈদুল ফিতর উপলক্ষে ২৪ ফেব্রুয়ারি থেকে ১৩ মার্চ পর্যন্ত ১৮ দিন ছুটি থাকবে। ঈদুল আজহা ও গ্রীষ্মকালীন অবকাশ মিলিয়ে ১৫ থেকে ২৭ মে পর্যন্ত ১৩ দিন ছুটি; ঈদুল আজহার সম্ভাব্য তারিখ ১৭ মে।",
+     "শীতকালীন অবকাশ ১৪ থেকে ২৮ ডিসেম্বর, এর মধ্যে ২৬ ডিসেম্বর শবে মেরাজের ছুটিও রয়েছে। প্রজ্ঞাপনে বলা হয়েছে, কোনো কর্মকর্তার পরিদর্শন বা সংবর্ধনার জন্য ক্লাস বন্ধ রাখা যাবে না এবং শিক্ষার্থীদের রাস্তায় দাঁড় করানো যাবে না।"
+    ]
+   },
+   "en": {
+    "t": "Revised 2027 holiday list for schools and colleges",
+    "s": "18 days for Ramadan and Eid al-Fitr",
+    "b": [
+     "Holidays total 72 days including weekends. Ramadan and Eid al-Fitr: 24 Feb–13 Mar; Eid al-Adha and summer: 15–27 May."
+    ]
+   },
+   "img": "assets/img/th/holiday-list-2027.jpg"
   },
   {
    "id": "sonahat",
-   "cat": "news",
+   "cat": "country",
    "date": "2026-09",
    "fb": "https://www.facebook.com/reel/1617688900003013/",
    "bn": {
@@ -170,10 +966,10 @@
      "لم يُتوصَّل بعدُ إلى حلٍّ نهائي، غير أن الأمل معقود على انتهاء الأزمة سريعًا عبر حوار سلمي وتسوية عادلة بين جميع الأطراف. ويعرض الفيديو كلمات العلماء الحاضرين. نرجو التعبير عن آرائكم بطريقة سلمية ومسؤولة."
     ]
    },
-   "img": "sonahat.jpg",
+   "img": "assets/img/th/sonahat.jpg",
    "gallery": [],
    "yt": null,
-   "hl": true
+   "district": "কুড়িগ্রাম"
   },
   {
    "id": "fazlul-language",
@@ -225,65 +1021,10 @@
      "حوار عن الطرق السهلة والفعّالة لتعلّم اللغات، والتجربة العملية، ونصائح مفيدة للطلاب. شاهدوا الحلقة كاملة وشاركونا آراءكم في التعليقات."
     ]
    },
-   "img": "fazlul.jpg",
+   "img": "assets/img/th/fazlul-language.jpg",
    "gallery": [],
    "yt": null,
-   "hl": true
-  },
-  {
-   "id": "fazlul-coming",
-   "cat": "podcast",
-   "date": "2026-10",
-   "img": "fazlul.jpg",
-   "gallery": [],
-   "yt": null,
-   "fb": "https://www.facebook.com/DishariOfficial/posts/pfbid02poRh9qpnj4xq13MFXuWZvvDAMiT3AS1RQacmA5qyZdNNhHXKriLqJuj9ND76V12Ul",
-   "bn": {
-    "t": "দিশারী পডকাস্টে আসছেন ফজলুল হক স্যার",
-    "s": "ভাষা শেখার সহজ ও কার্যকর পদ্ধতি নিয়ে বিশেষ আয়োজন",
-    "b": [
-     "একটি নতুন ভাষা কীভাবে সহজে শেখা যায়? ভাষা শেখার ক্ষেত্রে আমাদের সাধারণ ভুলগুলো কী? আর অল্প সময়ে কীভাবে কার্যকরভাবে একটি ভাষা শেখার অভ্যাস গড়ে তোলা সম্ভব?",
-     "এসব গুরুত্বপূর্ণ বিষয় নিয়ে রংপুরের কারমাইকেল কলেজের ইংরেজি বিভাগের সহযোগী অধ্যাপক ফজলুল হক স্যারের সঙ্গে আমাদের বিশেষ আয়োজন দিশারী পডকাস্ট।",
-     "ভাষা শেখার সহজ ও কার্যকর পদ্ধতি, বাস্তব অভিজ্ঞতা এবং শিক্ষার্থীদের জন্য প্রয়োজনীয় পরামর্শ নিয়ে সাজানো এই আলোচনা। সঙ্গে থাকুন দিশারীর। #দিশারী #DishaariPodcast #LanguageLearning"
-    ]
-   },
-   "en": {
-    "t": "Fazlul Haque sir comes to the Dishari Podcast",
-    "s": "A special episode on simple, effective ways to learn a language",
-    "b": [
-     "How can you learn a new language easily? What common mistakes do we make, and how can we build an effective language-learning habit in a short time?",
-     "On these questions, the Dishari Podcast presents a special conversation with Fazlul Haque, Associate Professor of English at Carmichael College, Rangpur.",
-     "The episode covers simple, effective methods, real experience and practical advice for students. Stay with Dishari."
-    ]
-   },
-   "hi": {
-    "t": "दिशारी पॉडकास्ट में आ रहे हैं फ़ज़लुल हक़ सर",
-    "s": "भाषा सीखने के आसान और प्रभावी तरीक़ों पर विशेष आयोजन",
-    "b": [
-     "एक नई भाषा आसानी से कैसे सीखें? भाषा सीखने में हमारी आम ग़लतियाँ क्या हैं, और कम समय में भाषा सीखने की प्रभावी आदत कैसे बनाएँ?",
-     "इन्हीं अहम सवालों पर रंगपुर के कारमाइकल कॉलेज के अंग्रेज़ी विभाग के एसोसिएट प्रोफ़ेसर फ़ज़लुल हक़ के साथ दिशारी पॉडकास्ट का विशेष आयोजन।",
-     "भाषा सीखने के आसान तरीक़े, वास्तविक अनुभव और विद्यार्थियों के लिए ज़रूरी सलाह। दिशारी के साथ बने रहें।"
-    ]
-   },
-   "ur": {
-    "t": "دشاری پوڈکاسٹ میں تشریف لا رہے ہیں فضل الحق صاحب",
-    "s": "زبان سیکھنے کے آسان اور مؤثر طریقوں پر خصوصی پیشکش",
-    "b": [
-     "نئی زبان آسانی سے کیسے سیکھی جائے؟ زبان سیکھنے میں ہماری عام غلطیاں کیا ہیں، اور کم وقت میں مؤثر عادت کیسے بنائی جائے؟",
-     "انہی اہم سوالات پر رنگپور کے کارمائیکل کالج کے شعبۂ انگریزی کے ایسوسی ایٹ پروفیسر فضل الحق صاحب کے ساتھ دشاری پوڈکاسٹ کی خصوصی نشست۔",
-     "زبان سیکھنے کے آسان طریقے، عملی تجربہ اور طلبہ کے لیے ضروری مشورے۔ دشاری کے ساتھ رہیں۔"
-    ]
-   },
-   "ar": {
-    "t": "فضل الحق ضيفًا على بودكاست ديشاري",
-    "s": "حلقة خاصة عن الطرق السهلة والفعّالة لتعلّم اللغات",
-    "b": [
-     "كيف نتعلّم لغة جديدة بسهولة؟ وما الأخطاء الشائعة في تعلّم اللغات، وكيف نبني عادة فعّالة للتعلّم في وقت قصير؟",
-     "حول هذه الأسئلة يقدّم بودكاست ديشاري حوارًا خاصًا مع الأستاذ فضل الحق، الأستاذ المشارك بقسم اللغة الإنجليزية في كلية كارمايكل برانغبور.",
-     "طرق سهلة وفعّالة، وتجربة عملية، ونصائح مفيدة للطلاب. ابقوا مع ديشاري."
-    ]
-   },
-   "hl": true
+   "fb2": "https://www.facebook.com/DishariOfficial/posts/pfbid02poRh9qpnj4xq13MFXuWZvvDAMiT3AS1RQacmA5qyZdNNhHXKriLqJuj9ND76V12Ul"
   },
   {
    "id": "hannan-interview",
@@ -335,10 +1076,13 @@
      "تُنشر المقابلة كاملة على حلقات إن شاء الله على صفحة ديشاري في فيسبوك وقناتها على يوتيوب."
     ]
    },
-   "img": "hannan-1.jpg",
-   "gallery": [],
+   "img": "assets/img/th/hannan-interview.jpg",
+   "gallery": [
+    "hannan-1.jpg",
+    "hannan-3.jpg"
+   ],
    "yt": null,
-   "hl": true
+   "fb2": "https://www.facebook.com/DishariOfficial/posts/pfbid0GhBD3Az1buDH8PuCscrFbPfCidiXDKQ9oUgGMuhe8bcFLghUdaRorNb6diJFvjtvl"
   },
   {
    "id": "ulama-finance",
@@ -385,10 +1129,9 @@
      "شاهدوا هذا الجزء من مقابلة ديشاري الخاصة في الفيديو."
     ]
    },
-   "img": "hannan-3.jpg",
+   "img": "assets/img/th/ulama-finance.jpg",
    "gallery": [],
-   "yt": null,
-   "hl": true
+   "yt": null
   },
   {
    "id": "unity",
@@ -435,63 +1178,9 @@
      "حوار ثري بالتجارب والنصائح القيّمة والتوجيهات المناسبة. وستُنشر المقابلة كاملة على حلقات إن شاء الله."
     ]
    },
-   "img": "unity-guest.jpg",
+   "img": "assets/img/th/unity.jpg",
    "gallery": [],
-   "yt": "5UrRyGfMFe8",
-   "hl": true
-  },
-  {
-   "id": "hannan-coming",
-   "cat": "interview",
-   "date": "2026-07",
-   "img": "hannan-3.jpg",
-   "gallery": [
-    "hannan-1.jpg",
-    "hannan-3.jpg"
-   ],
-   "yt": null,
-   "fb": "https://www.facebook.com/DishariOfficial/posts/pfbid0GhBD3Az1buDH8PuCscrFbPfCidiXDKQ9oUgGMuhe8bcFLghUdaRorNb6diJFvjtvl",
-   "bn": {
-    "t": "খুব শিগগিরই আসছে মুফতি আব্দুল হান্নান কাসেমীর সাথে বিশেষ পডকাস্ট",
-    "s": "জীবনের অভিজ্ঞতা, মূল্যবান নসীহত ও সময়োপযোগী দিকনির্দেশনা",
-    "b": [
-     "খুব শিগগিরই আসছে হজরত মুফতি আব্দুল হান্নান কাসেমী সাহেবের সাথে দিশারীর বিশেষ পডকাস্ট।",
-     "জীবনের অভিজ্ঞতা, মূল্যবান নসীহত ও সময়োপযোগী দিকনির্দেশনা নিয়ে থাকছে গুরুত্বপূর্ণ আলোচনা। ধারণের কিছু মুহূর্ত দেখুন ছবিতে।"
-    ]
-   },
-   "en": {
-    "t": "Coming soon: special podcast with Mufti Abdul Hannan Qasemi",
-    "s": "Life experience, valuable advice and timely guidance",
-    "b": [
-     "Coming soon: Dishari's special podcast with Hazrat Mufti Abdul Hannan Qasemi.",
-     "An important conversation on life experience, valuable advice and timely guidance. See some moments from the recording in the photos."
-    ]
-   },
-   "hi": {
-    "t": "जल्द आ रहा है मुफ़्ती अब्दुल हन्नान क़ासमी के साथ विशेष पॉडकास्ट",
-    "s": "जीवन के अनुभव, क़ीमती नसीहत और समयानुकूल मार्गदर्शन",
-    "b": [
-     "जल्द ही आ रहा है हज़रत मुफ़्ती अब्दुल हन्नान क़ासमी के साथ दिशारी का विशेष पॉडकास्ट।",
-     "जीवन के अनुभव, क़ीमती नसीहत और समयानुकूल मार्गदर्शन पर अहम बातचीत। रिकॉर्डिंग के कुछ पल तस्वीरों में देखें।"
-    ]
-   },
-   "ur": {
-    "t": "جلد آ رہا ہے: مفتی عبدالحنان قاسمی کے ساتھ خصوصی پوڈکاسٹ",
-    "s": "زندگی کے تجربات، قیمتی نصیحتیں اور بروقت رہنمائی",
-    "b": [
-     "جلد ہی آ رہا ہے حضرت مفتی عبدالحنان قاسمی صاحب کے ساتھ دشاری کا خصوصی پوڈکاسٹ۔",
-     "زندگی کے تجربات، قیمتی نصیحتوں اور بروقت رہنمائی پر اہم گفتگو۔ ریکارڈنگ کے چند لمحات تصاویر میں دیکھیں۔"
-    ]
-   },
-   "ar": {
-    "t": "قريبًا: بودكاست خاص مع المفتي عبد الحنان القاسمي",
-    "s": "تجارب الحياة والنصائح القيّمة والتوجيهات المناسبة",
-    "b": [
-     "قريبًا بودكاست ديشاري الخاص مع فضيلة المفتي عبد الحنان القاسمي.",
-     "حوار مهم حول تجارب الحياة والنصائح القيّمة والتوجيهات المناسبة للعصر. شاهدوا بعض لحظات التسجيل في الصور."
-    ]
-   },
-   "hl": true
+   "yt": "5UrRyGfMFe8"
   },
   {
    "id": "arabic-podcast",
@@ -504,6 +1193,7 @@
     "b": [
      "আরবি ভাষা বিষয়ক দিশারীর পডকাস্টে সম্মানিত অতিথি হিসেবে উপস্থিত ছিলেন আত তাহযিব আইডিয়াল মাদ্রাসার আরবি ভাষা বিভাগের প্রধান মুফতি ইমরান হুসাইন (হাফিযাহুল্লাহ)।",
      "পুরো আলোচনা হয়েছে আরবি ভাষায়: কুরআন ও সুন্নাহ বোঝায় আরবির গুরুত্ব, শেখার সেরা পদ্ধতি, দক্ষতা অর্জনে অনুশীলনের ভূমিকা, শিক্ষার্থীরা কেন মাঝপথে থেমে যায়, মাদানী ও কদীম নেসাবের পার্থক্য এবং বাংলাদেশে প্রশিক্ষণ কোর্সের বাস্তবতা।",
+     "পডকাস্টে আরবি ভাষার গুরুত্ব, শেখার পদ্ধতি, শিক্ষার্থীদের চ্যালেঞ্জ এবং আধুনিক শিক্ষাব্যবস্থা নিয়ে প্রাণবন্ত আলোচনা হয়। নিচে পডকাস্টের কিছু মুহূর্তের ছবি দেওয়া হলো।",
      "আরবি অনুশীলন ও দক্ষতা বৃদ্ধির অংশ হিসেবে এই আয়োজন; উদ্দেশ্য শেখা, চর্চা ও উপকার ছড়িয়ে দেওয়া। গঠনমূলক পরামর্শ ও সংশোধন সাদরে গ্রহণযোগ্য। جزاكم الله خيرًا"
     ]
    },
@@ -543,63 +1233,13 @@
      "هذا العمل جزء من أنشطتنا في ممارسة اللغة العربية وتطوير مهاراتنا فيها، والغرض منه التعلّم ونشر الفائدة فقط. ونرحب بالنقد والتصحيح البنّاء. جزاكم الله خيرًا"
     ]
    },
-   "img": "arabic-2.jpg",
-   "gallery": [],
-   "yt": "Xgo6vx0-Qkc",
-   "hl": true
-  },
-  {
-   "id": "arabic-moments",
-   "cat": "podcast",
-   "date": "2026-06",
-   "img": "arabic-3.jpg",
+   "img": "assets/img/th/arabic-podcast.jpg",
    "gallery": [
     "arabic-2.jpg",
     "arabic-3.jpg"
    ],
-   "yt": null,
-   "fb": "https://www.facebook.com/DishariOfficial/posts/pfbid02spP4QWujyXTY2QJD36KyZQX6A5YauuXqLQVXPfYQDtJPXSWDTGwYdZbVmCDyunyfl",
-   "bn": {
-    "t": "আরবি ভাষা বিষয়ক পডকাস্টের কিছু মুহূর্ত",
-    "s": "অতিথি আত তাহযিব আইডিয়াল মাদ্রাসার আরবি বিভাগের প্রধান মুফতি ইমরান হুসাইন",
-    "b": [
-     "আজকের আরবি ভাষা বিষয়ক পডকাস্টে সম্মানিত অতিথি হিসেবে উপস্থিত ছিলেন আত তাহযিব আইডিয়াল মাদ্রাসার আরবি ভাষা বিভাগের বিভাগীয় প্রধান মুফতি ইমরান হুসাইন (হাফিযাহুল্লাহ)।",
-     "আরবি ভাষার গুরুত্ব, শেখার পদ্ধতি, শিক্ষার্থীদের চ্যালেঞ্জ এবং আধুনিক শিক্ষাব্যবস্থা নিয়ে ছিল প্রাণবন্ত আলোচনা। সকলের দোয়া কামনা করছি। جزاكم الله خيرًا"
-    ]
-   },
-   "en": {
-    "t": "Moments from the Arabic-language podcast",
-    "s": "Guest: Mufti Imran Hussain, head of Arabic at At-Tahzib Ideal Madrasa",
-    "b": [
-     "Our honoured guest on today's Arabic-language podcast was Mufti Imran Hussain, head of the Arabic Language Department at At-Tahzib Ideal Madrasa.",
-     "A lively discussion on the importance of Arabic, how to learn it, students' challenges and the modern education system. We ask for your prayers."
-    ]
-   },
-   "hi": {
-    "t": "अरबी भाषा पॉडकास्ट के कुछ पल",
-    "s": "अतिथि: अत-तहज़ीब आइडियल मदरसा के अरबी विभाग प्रमुख मुफ़्ती इमरान हुसैन",
-    "b": [
-     "आज के अरबी भाषा पॉडकास्ट में सम्मानित अतिथि थे अत-तहज़ीब आइडियल मदरसा के अरबी भाषा विभाग के प्रमुख मुफ़्ती इमरान हुसैन।",
-     "अरबी का महत्व, सीखने का तरीक़ा, विद्यार्थियों की चुनौतियाँ और आधुनिक शिक्षा व्यवस्था पर जीवंत चर्चा। सबसे दुआ की दरख़्वास्त है।"
-    ]
-   },
-   "ur": {
-    "t": "عربی زبان کے پوڈکاسٹ کے چند لمحات",
-    "s": "مہمان: التہذیب آئیڈیل مدرسہ کے شعبۂ عربی کے صدر مفتی عمران حسین",
-    "b": [
-     "آج کے عربی زبان کے پوڈکاسٹ میں معزز مہمان التہذیب آئیڈیل مدرسہ کے شعبۂ عربی کے صدر مفتی عمران حسین (حفظہ اللہ) تھے۔",
-     "عربی کی اہمیت، سیکھنے کے طریقے، طلبہ کے چیلنجز اور جدید نظامِ تعلیم پر جاندار گفتگو ہوئی۔ سب سے دعا کی درخواست ہے۔"
-    ]
-   },
-   "ar": {
-    "t": "لحظات من بودكاست اللغة العربية",
-    "s": "الضيف: المفتي عمران حسين، رئيس قسم العربية في مدرسة التهذيب النموذجية",
-    "b": [
-     "كان ضيفنا الكريم في بودكاست اللغة العربية اليوم المفتي عمران حسين حفظه الله، رئيس قسم اللغة العربية في مدرسة التهذيب النموذجية.",
-     "دار نقاش حيّ حول أهمية اللغة العربية وطرق تعلّمها وتحديات الطلاب ونظام التعليم الحديث. نسألكم الدعاء. جزاكم الله خيرًا"
-    ]
-   },
-   "hl": true
+   "yt": "Xgo6vx0-Qkc",
+   "fb2": "https://www.facebook.com/DishariOfficial/posts/pfbid02spP4QWujyXTY2QJD36KyZQX6A5YauuXqLQVXPfYQDtJPXSWDTGwYdZbVmCDyunyfl"
   }
  ]
 }

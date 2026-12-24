@@ -1,0 +1,68 @@
+media:
+  input: assets/img
+  output: assets/img
+content:
+  - name: news
+    label: "দিশারি সংবাদ"
+    type: file
+    path: content/news.json
+    format: json
+    fields:
+      - name: articles
+        label: "সংবাদ / পোস্ট"
+        type: object
+        list: true
+        fields:
+          - { name: id, label: "আইডি (ইংরেজিতে, ফাঁকা ছাড়া, যেমন new-podcast)", type: string, required: true }
+          - { name: cat, label: "বিভাগ", type: select, options: { values: [news, podcast, interview] } }
+          - { name: date, label: "মাস (যেমন 2026-12)", type: string }
+          - { name: lead, label: "প্রধান খবর হিসেবে উপরে দেখাবে", type: boolean }
+          - { name: img, label: "প্রধান ছবি", type: image }
+          - { name: gallery, label: "আরও ছবি", type: image, list: true }
+          - { name: yt, label: "YouTube ভিডিও আইডি (যেমন 5UrRyGfMFe8)", type: string }
+          - { name: hl, label: "Letterpress শিরোনাম-ছবি আছে (নতুন খবরে বন্ধ রাখুন)", type: boolean }
+          - { name: fb, label: "ফেসবুক পোস্ট/রিলের লিংক", type: string }
+          - name: bn
+            label: "বাংলা"
+            type: object
+            fields:
+              - { name: t, label: "শিরোনাম", type: string }
+              - { name: s, label: "উপশিরোনাম", type: string }
+              - { name: b, label: "অনুচ্ছেদ", type: text, list: true }
+          - name: en
+            label: "English"
+            type: object
+            fields:
+              - { name: t, label: "শিরোনাম", type: string }
+              - { name: s, label: "উপশিরোনাম", type: string }
+              - { name: b, label: "অনুচ্ছেদ", type: text, list: true }
+          - name: hi
+            label: "हिन्दी"
+            type: object
+            fields:
+              - { name: t, label: "শিরোনাম", type: string }
+              - { name: s, label: "উপশিরোনাম", type: string }
+              - { name: b, label: "অনুচ্ছেদ", type: text, list: true }
+          - name: ur
+            label: "اردو"
+            type: object
+            fields:
+              - { name: t, label: "শিরোনাম", type: string }
+              - { name: s, label: "উপশিরোনাম", type: string }
+              - { name: b, label: "অনুচ্ছেদ", type: text, list: true }
+          - name: ar
+            label: "العربية"
+            type: object
+            fields:
+              - { name: t, label: "শিরোনাম", type: string }
+              - { name: s, label: "উপশিরোনাম", type: string }
+              - { name: b, label: "অনুচ্ছেদ", type: text, list: true }
+      - name: ticker
+        label: "শিরোনাম টিকার"
+        type: object
+        fields:
+          - { name: bn, label: "বাংলা", type: string, list: true }
+          - { name: en, label: "English", type: string, list: true }
+          - { name: hi, label: "हिन्दी", type: string, list: true }
+          - { name: ur, label: "اردو", type: string, list: true }
+          - { name: ar, label: "العربية", type: string, list: true }

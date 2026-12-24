@@ -273,7 +273,7 @@ const ip=p=>/\//.test(p)?String(p).replace(/^\//,""):`assets/img/${p}`;
 const img=a=>a.img?ip(a.img):"assets/img/og.jpg";
 const place=a=>a.country||a.district||"";
 function kick(a){const p=place(a);return `<span class="kick">${esc(u(catOf(a)))}${p?` <span class="pl">· ${esc(pl(p))}</span>`:""}</span>`}
-function lead(a){const t=L==="bn"&&a.hl?`<img src="assets/hl/${esc(a.id)}.png" alt="${esc(T(a).t)}">`:esc(T(a).t);return `<a class="leadst" href="#/a/${esc(a.id)}"><img class="ph" src="${img(a)}" alt="">${kick(a)}<h1 class="t">${t}</h1><p>${esc(T(a).s)}</p><div class="meta">${esc(u("desk"))} · ${dateStr(a.date)}</div></a>`}
+function lead(a){const t=esc(T(a).t);return `<a class="leadst" href="#/a/${esc(a.id)}"><img class="ph" src="${img(a)}" alt="">${kick(a)}<h1 class="t">${t}</h1><p>${esc(T(a).s)}</p><div class="meta">${esc(u("desk"))} · ${dateStr(a.date)}</div></a>`}
 function card(a){return `<a class="card" href="#/a/${esc(a.id)}"><img class="ph" src="${img(a)}" alt="" loading="lazy"><h3 class="t">${esc(T(a).t)}</h3><p>${esc(T(a).s)}</p><div class="meta">${kick(a)} · ${dateStr(a.date)}</div></a>`}
 function mo(a){return `<a class="mo" href="#/a/${esc(a.id)}"><div>${kick(a)}<h3 class="t">${esc(T(a).t)}</h3><div class="meta">${dateStr(a.date)}</div></div><img src="${img(a)}" alt="" loading="lazy"></a>`}
 function feat(a){return `<a class="feat" href="#/a/${esc(a.id)}"><img class="ph" src="${img(a)}" alt="" loading="lazy">${kick(a)}<h3 class="t">${esc(T(a).t)}</h3><p>${esc(T(a).s)}</p></a>`}

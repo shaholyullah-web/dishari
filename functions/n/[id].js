@@ -10,6 +10,7 @@ export async function onRequest({ params, request, env }) {
     const r = await env.ASSETS.fetch(new URL("/content/news.json", url.origin));
     const d = await r.json();
     a = (d.articles || []).find(x => sid(x) === id);
+    if (!a && env.NEWS) { const k = JSON.parse((await env.NEWS.get("articles")) || "[]"); a = k.find(x => x.id === id); }
   } catch (e) {}
   const target = `/#/a/${encodeURIComponent(id)}`;
   if (!a) return Response.redirect(new URL(target, url.origin).toString(), 302);

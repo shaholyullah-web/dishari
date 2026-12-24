@@ -41,7 +41,8 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
 .top{background:var(--ink);color:#cfcfcf;font-size:13px}
 .top .wrap{display:flex;align-items:center;gap:14px;min-height:36px;flex-wrap:wrap}
 .top .dt b{color:#fff;font-weight:700}.top .dt span{opacity:.75}
-.langs{margin-inline-start:auto;display:flex;gap:2px}
+.langs{display:flex;gap:2px}
+.login{margin-inline-start:auto;display:inline-flex;align-items:center;gap:5px;color:var(--y);font-weight:700;font-size:13px;padding:4px 10px;border:1px solid #444;border-radius:99px}.login svg{width:13px;height:13px;fill:currentColor}.login:hover{background:var(--y);color:var(--ink)}
 .langs button{background:none;border:0;color:#cfcfcf;font:500 13px var(--f);padding:5px 9px;cursor:pointer;border-radius:3px}
 .langs button[data-l=bn]{font-family:Bornomala}.langs button[data-l=hi]{font-family:Deva}.langs button[data-l=ur],.langs button[data-l=ar]{font-family:Naskh}.langs button[data-l=en]{font-family:Inter}
 .langs button[aria-pressed=true]{background:var(--y);color:var(--ink);font-weight:700}
@@ -204,7 +205,7 @@ html[data-lang=ur] .t,html[data-lang=ur] .art h1{line-height:1.95}html[data-lang
 @media(max-width:620px){
  .latest li .t{font-size:14.5px}.kick{font-size:12.5px}
  body{font-size:16px}.wrap{padding:0 14px}
- .top .wrap{justify-content:center;gap:4px;padding:3px 0}.top .dt{width:100%;text-align:center;font-size:12px}.langs{margin:0}.langs button{padding:3px 7px;font-size:12.5px}
+ .top .wrap{justify-content:center;gap:4px 8px;padding:3px 0}.login{margin:0;padding:2px 9px;font-size:12px}.top .dt{width:100%;text-align:center;font-size:12px}.langs{margin:0}.langs button{padding:3px 7px;font-size:12.5px}
  .mast .wrap{grid-template-columns:1fr;justify-items:center;padding-top:10px;padding-bottom:8px}.mast .l{display:none}
  .brand img.logo{width:58px;height:58px}.brand .tag{height:15px}.brand .tagtx{font-size:11.5px}
  nav.main a{padding:10px 10px;font-size:14.5px}
@@ -227,7 +228,7 @@ html[data-lang=ur] .t,html[data-lang=ur] .art h1{line-height:1.95}html[data-lang
 <body>
 <div class="top"><div class="wrap">
  <span class="dt"><b id="today"></b> <span id="hijri"></span></span>
- <div class="langs" id="langs"><button data-l="bn">বাংলা</button><button data-l="en">English</button><button data-l="hi">हिन्दी</button><button data-l="ur">اردو</button><button data-l="ar">العربية</button></div>
+ <a class="login" id="loginbtn" href="admin/"><svg viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4.4 0-8 2.2-8 5v3h16v-3c0-2.8-3.6-5-8-5z"/></svg><span></span></a><div class="langs" id="langs"><button data-l="bn">বাংলা</button><button data-l="en">English</button><button data-l="hi">हिन्दी</button><button data-l="ur">اردو</button><button data-l="ar">العربية</button></div>
 </div></div>
 <header class="mast"><div class="wrap">
  <div class="l" id="mastl"></div>
@@ -252,17 +253,20 @@ const UI={
  ur:{home:"صفحۂ اول",news:"خبریں",podcast:"پوڈکاسٹ",interview:"انٹرویوز",video:"ویڈیو",about:"دشاری کے بارے میں",contact:"رابطہ",breaking:"سرخیاں",latest:"تازہ ترین",more:"مزید",watch:"ویڈیو دیکھیں",desk:"دشاری ڈیسک",src:"ماخذ: دشاری کا فیس بک پیج",fbOpen:"فیس بک پر دیکھیں",share:"شیئر",copy:"لنک کاپی",copied:"کاپی ہو گیا",related:"مزید پڑھیں",verse:"”ہمت نہ ہارو اور غم نہ کرو۔“ (آلِ عمران 3:139)",tag:"جہاں حوصلہ ملتا ہے",aboutT:"دشاری ایک تعلیمی اور معلوماتی نیوز پلیٹ فارم ہے: علمائے کرام، ماہرینِ تعلیم اور ممتاز شخصیات کے انٹرویوز، زبان سیکھنے پر پوڈکاسٹ اور حالاتِ حاضرہ کی خبریں۔",follow:"فیس بک پر فالو کریں",sections:"شعبے",contactT:"خبر، رائے بھیجنے یا پوڈکاسٹ مہمان تجویز کرنے کے لیے رابطہ کریں۔",copyT:"دشاری۔ جملہ حقوق محفوظ ہیں۔",gallery:"تصاویر میں",back:"صفحۂ اول پر واپس",nf:"خبر نہیں ملی۔",bio:"Don’t lose hope, nor be sad.",submit:"خبر بھیجیں",subT:"اپنے علاقے کی خبر دشاری کو بھیجیں",subSteps:["فارم میں نام، فون، علاقہ اور خبر کی تفصیل لکھیں۔","واٹس ایپ یا ای میل سے بھیجیں کا بٹن دبائیں؛ پیغام تیار ہو کر کھلے گا۔","تصاویر یا ویڈیو ہوں تو اسی واٹس ایپ نمبر پر بھیج دیں۔","تصدیق کے بعد ادارتی شعبہ خبر شائع کرے گا۔"],fName:"آپ کا نام",fPhone:"موبائل نمبر",fPlace:"علاقہ / ضلع",fTitle:"خبر کی سرخی",fBody:"خبر کی تفصیل",fSendWa:"واٹس ایپ پر بھیجیں",fSendMail:"ای میل سے بھیجیں",fReq:"براہِ کرم نام، سرخی اور تفصیل لکھیں۔",addrT:"رابطے کا پتہ"},
  ar:{home:"الرئيسية",news:"أخبار",podcast:"بودكاست",interview:"مقابلات",video:"فيديو",about:"عن ديشاري",contact:"اتصل بنا",breaking:"عاجل",latest:"الأحدث",more:"المزيد",watch:"شاهد الفيديو",desk:"مكتب ديشاري",src:"المصدر: صفحة ديشاري على فيسبوك",fbOpen:"شاهد على فيسبوك",share:"مشاركة",copy:"نسخ الرابط",copied:"تم النسخ",related:"اقرأ أيضًا",verse:"«وَلَا تَهِنُوا وَلَا تَحْزَنُوا» (آل عمران: 139)",tag:"حيث يوجد الإلهام",aboutT:"ديشاري منصة إخبارية تعليمية: مقابلات مع العلماء والتربويين والشخصيات البارزة، وبودكاست حول تعلّم اللغات، وأخبار الساعة.",follow:"تابعنا على فيسبوك",sections:"الأقسام",contactT:"تواصلوا معنا لإرسال الأخبار والآراء أو اقتراح ضيف للبودكاست.",copyT:"ديشاري. جميع الحقوق محفوظة.",gallery:"بالصور",back:"العودة إلى الرئيسية",nf:"الخبر غير موجود.",bio:"Don’t lose hope, nor be sad.",submit:"أرسل خبرًا",subT:"أرسل أخبار منطقتك إلى ديشاري",subSteps:["اكتب اسمك وهاتفك ومنطقتك وتفاصيل الخبر في النموذج.","اضغط إرسال عبر واتساب أو البريد؛ ستفتح الرسالة جاهزة.","إن كانت لديك صور أو فيديو فأرسلها إلى رقم واتساب نفسه.","بعد التحقق ينشر القسم التحريري الخبر."],fName:"اسمك",fPhone:"رقم الجوال",fPlace:"المنطقة / المحافظة",fTitle:"عنوان الخبر",fBody:"تفاصيل الخبر",fSendWa:"أرسل عبر واتساب",fSendMail:"أرسل بالبريد",fReq:"يرجى كتابة الاسم والعنوان والتفاصيل.",addrT:"عنوان التواصل"}};
 const UI2={
- bn:{national:"জাতীয়",politics:"রাজনীতি",country:"সারাদেশ",world:"আন্তর্জাতিক",islam:"ইসলাম",economy:"অর্থনীতি",sports:"খেলা",tech:"প্রযুক্তি",edu:"শিক্ষা",health:"স্বাস্থ্য",all:"সব",allNews:"সব খবর",srcT:"তথ্যসূত্র",readAt:"মূল প্রতিবেদন",top:"শীর্ষ খবর",prayer:"নামাজের সময়সূচি",editorNote:"দিশারির নিজস্ব ভাষায় লেখা; তথ্য নেওয়া হয়েছে উল্লিখিত সংবাদমাধ্যম থেকে।",ours:"দিশারির নিজস্ব প্রতিবেদন",more2:"আরও",share:"শেয়ার",shareT:"এই খবরটি শেয়ার করুন",copied2:"লিংক কপি হয়েছে",msHint:"লিংক কপি হয়েছে, মেসেঞ্জারে পেস্ট করুন",pdf:"PDF ডাউনলোড",pdfWait:"তৈরি হচ্ছে…"},
- en:{national:"National",politics:"Politics",country:"Bangladesh",world:"World",islam:"Islam",economy:"Economy",sports:"Sport",tech:"Technology",edu:"Education",health:"Health",all:"All",allNews:"All news",srcT:"Source",readAt:"Original report",top:"Top stories",prayer:"Prayer times",editorNote:"Written by Dishari in its own words; facts from the outlet named.",ours:"Dishari's own report",more2:"More",share:"Share",shareT:"Share this story",copied2:"Link copied",msHint:"Link copied — paste it in Messenger",pdf:"Download PDF",pdfWait:"Preparing…"},
- hi:{national:"राष्ट्रीय",politics:"राजनीति",country:"बांग्लादेश",world:"अंतरराष्ट्रीय",islam:"इस्लाम",economy:"अर्थव्यवस्था",sports:"खेल",tech:"तकनीक",edu:"शिक्षा",health:"स्वास्थ्य",all:"सभी",allNews:"सभी ख़बरें",srcT:"स्रोत",readAt:"मूल रिपोर्ट",top:"प्रमुख ख़बरें",prayer:"नमाज़ का समय",editorNote:"दिशारी द्वारा अपने शब्दों में लिखा गया; तथ्य उल्लिखित स्रोत से।",ours:"दिशारी की अपनी रिपोर्ट",more2:"और",share:"शेयर",shareT:"यह ख़बर शेयर करें",copied2:"लिंक कॉपी हुआ",msHint:"लिंक कॉपी हुआ, मैसेंजर में पेस्ट करें",pdf:"PDF डाउनलोड",pdfWait:"तैयार हो रहा है…"},
- ur:{national:"قومی",politics:"سیاست",country:"بنگلہ دیش",world:"بین الاقوامی",islam:"اسلام",economy:"معیشت",sports:"کھیل",tech:"ٹیکنالوجی",edu:"تعلیم",health:"صحت",all:"سب",allNews:"تمام خبریں",srcT:"ماخذ",readAt:"اصل رپورٹ",top:"اہم خبریں",prayer:"اوقاتِ نماز",editorNote:"دشاری نے اپنے الفاظ میں لکھا؛ معلومات مذکورہ ذریعے سے۔",ours:"دشاری کی اپنی رپورٹ",more2:"مزید",share:"شیئر",shareT:"یہ خبر شیئر کریں",copied2:"لنک کاپی ہو گیا",msHint:"لنک کاپی ہو گیا، میسنجر میں پیسٹ کریں",pdf:"PDF ڈاؤن لوڈ",pdfWait:"تیار ہو رہا ہے…"},
- ar:{national:"وطني",politics:"سياسة",country:"بنغلاديش",world:"دولي",islam:"إسلاميات",economy:"اقتصاد",sports:"رياضة",tech:"تقنية",edu:"تعليم",health:"صحة",all:"الكل",allNews:"كل الأخبار",srcT:"المصدر",readAt:"التقرير الأصلي",top:"أبرز الأخبار",prayer:"مواقيت الصلاة",editorNote:"كتبه ديشاري بأسلوبه؛ والمعلومات من المصدر المذكور.",ours:"تقرير خاص بديشاري",more2:"المزيد",share:"مشاركة",shareT:"شارك هذا الخبر",copied2:"تم نسخ الرابط",msHint:"تم نسخ الرابط، الصقه في ماسنجر",pdf:"تنزيل PDF",pdfWait:"جارٍ التحضير…"}};
+ bn:{national:"জাতীয়",politics:"রাজনীতি",country:"সারাদেশ",world:"আন্তর্জাতিক",islam:"ইসলাম",economy:"অর্থনীতি",sports:"খেলা",tech:"প্রযুক্তি",edu:"শিক্ষা",health:"স্বাস্থ্য",all:"সব",allNews:"সব খবর",srcT:"তথ্যসূত্র",readAt:"মূল প্রতিবেদন",top:"শীর্ষ খবর",prayer:"নামাজের সময়সূচি",editorNote:"দিশারির নিজস্ব ভাষায় লেখা; তথ্য নেওয়া হয়েছে উল্লিখিত সংবাদমাধ্যম থেকে।",ours:"দিশারির নিজস্ব প্রতিবেদন",more2:"আরও",share:"শেয়ার",shareT:"এই খবরটি শেয়ার করুন",copied2:"লিংক কপি হয়েছে",msHint:"লিংক কপি হয়েছে, মেসেঞ্জারে পেস্ট করুন",reporter:"প্রতিবেদক",login:"অ্যাডমিন লগইন",pdf:"PDF ডাউনলোড",pdfWait:"তৈরি হচ্ছে…"},
+ en:{national:"National",politics:"Politics",country:"Bangladesh",world:"World",islam:"Islam",economy:"Economy",sports:"Sport",tech:"Technology",edu:"Education",health:"Health",all:"All",allNews:"All news",srcT:"Source",readAt:"Original report",top:"Top stories",prayer:"Prayer times",editorNote:"Written by Dishari in its own words; facts from the outlet named.",ours:"Dishari's own report",more2:"More",share:"Share",shareT:"Share this story",copied2:"Link copied",msHint:"Link copied — paste it in Messenger",reporter:"Reporter",login:"Admin login",pdf:"Download PDF",pdfWait:"Preparing…"},
+ hi:{national:"राष्ट्रीय",politics:"राजनीति",country:"बांग्लादेश",world:"अंतरराष्ट्रीय",islam:"इस्लाम",economy:"अर्थव्यवस्था",sports:"खेल",tech:"तकनीक",edu:"शिक्षा",health:"स्वास्थ्य",all:"सभी",allNews:"सभी ख़बरें",srcT:"स्रोत",readAt:"मूल रिपोर्ट",top:"प्रमुख ख़बरें",prayer:"नमाज़ का समय",editorNote:"दिशारी द्वारा अपने शब्दों में लिखा गया; तथ्य उल्लिखित स्रोत से।",ours:"दिशारी की अपनी रिपोर्ट",more2:"और",share:"शेयर",shareT:"यह ख़बर शेयर करें",copied2:"लिंक कॉपी हुआ",msHint:"लिंक कॉपी हुआ, मैसेंजर में पेस्ट करें",reporter:"संवाददाता",login:"एडमिन लॉगिन",pdf:"PDF डाउनलोड",pdfWait:"तैयार हो रहा है…"},
+ ur:{national:"قومی",politics:"سیاست",country:"بنگلہ دیش",world:"بین الاقوامی",islam:"اسلام",economy:"معیشت",sports:"کھیل",tech:"ٹیکنالوجی",edu:"تعلیم",health:"صحت",all:"سب",allNews:"تمام خبریں",srcT:"ماخذ",readAt:"اصل رپورٹ",top:"اہم خبریں",prayer:"اوقاتِ نماز",editorNote:"دشاری نے اپنے الفاظ میں لکھا؛ معلومات مذکورہ ذریعے سے۔",ours:"دشاری کی اپنی رپورٹ",more2:"مزید",share:"شیئر",shareT:"یہ خبر شیئر کریں",copied2:"لنک کاپی ہو گیا",msHint:"لنک کاپی ہو گیا، میسنجر میں پیسٹ کریں",reporter:"نامہ نگار",login:"ایڈمن لاگ اِن",pdf:"PDF ڈاؤن لوڈ",pdfWait:"تیار ہو رہا ہے…"},
+ ar:{national:"وطني",politics:"سياسة",country:"بنغلاديش",world:"دولي",islam:"إسلاميات",economy:"اقتصاد",sports:"رياضة",tech:"تقنية",edu:"تعليم",health:"صحة",all:"الكل",allNews:"كل الأخبار",srcT:"المصدر",readAt:"التقرير الأصلي",top:"أبرز الأخبار",prayer:"مواقيت الصلاة",editorNote:"كتبه ديشاري بأسلوبه؛ والمعلومات من المصدر المذكور.",ours:"تقرير خاص بديشاري",more2:"المزيد",share:"مشاركة",shareT:"شارك هذا الخبر",copied2:"تم نسخ الرابط",msHint:"تم نسخ الرابط، الصقه في ماسنجر",reporter:"مراسل",login:"دخول المشرف",pdf:"تنزيل PDF",pdfWait:"جارٍ التحضير…"}};
 for(const l in UI2)Object.assign(UI[l],UI2[l]);
 const PL_EN={"মধ্যপ্রাচ্য":"Middle East","দক্ষিণ এশিয়া":"South Asia","আমেরিকা":"Americas","ইউরোপ":"Europe","এশিয়া":"Asia","আফ্রিকা":"Africa","ফিলিস্তিন":"Palestine","পাকিস্তান":"Pakistan","আফগানিস্তান-পাকিস্তান":"Afghanistan–Pakistan","ইরান":"Iran","যুক্তরাষ্ট্র":"USA","যুক্তরাষ্ট্র-চীন":"USA–China","সৌদি আরব":"Saudi Arabia","কম্বোডিয়া":"Cambodia","স্পেন":"Spain","কুড়িগ্রাম":"Kurigram","নাটোর":"Natore","ময়মনসিংহ":"Mymensingh"};
 const LOC={bn:"bn-BD",en:"en-GB",hi:"hi-IN",ur:"ur-PK",ar:"ar-EG"};
 const NAV=["national","politics","country","world","islam","economy","sports","tech","edu","health","podcast","interview"];
 const REGIONS=["মধ্যপ্রাচ্য","দক্ষিণ এশিয়া","আমেরিকা","ইউরোপ"];
 let L="bn";
+function hsh(t){let h=5381;for(const ch of String(t||""))h=((h<<5)+h+ch.codePointAt(0))|0;return (h>>>0).toString(36)}
+function prep(){const A=DATA.articles;A.forEach((a,i)=>{a._i=i;if(!a.id)a.id="n"+String(a.date||"").replace(/-/g,"")+"-"+hsh(a.bn&&a.bn.t)});A.sort((x,y)=>String(y.date||"").localeCompare(String(x.date||""))||x._i-y._i)}
+prep();
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const T=a=>a[L]||(L!=="bn"&&a.en)||a.bn;
@@ -274,7 +278,7 @@ const ip=p=>/\//.test(p)?String(p).replace(/^\//,""):`assets/img/${p}`;
 const img=a=>a.img?ip(a.img):"assets/img/og.jpg";
 const place=a=>a.country||a.district||"";
 function kick(a){const p=place(a);return `<span class="kick">${esc(u(catOf(a)))}${p?` <span class="pl">· ${esc(pl(p))}</span>`:""}</span>`}
-function lead(a){const t=esc(T(a).t);return `<a class="leadst" href="#/a/${esc(a.id)}"><img class="ph" src="${img(a)}" alt="">${kick(a)}<h1 class="t">${t}</h1><p>${esc(T(a).s)}</p><div class="meta">${esc(u("desk"))} · ${dateStr(a.date)}</div></a>`}
+function lead(a){const t=esc(T(a).t);return `<a class="leadst" href="#/a/${esc(a.id)}"><img class="ph" src="${img(a)}" alt="">${kick(a)}<h1 class="t">${t}</h1><p>${esc(T(a).s)}</p><div class="meta">${a.by?esc(a.by):esc(u("desk"))} · ${dateStr(a.date)}</div></a>`}
 function card(a){return `<a class="card" href="#/a/${esc(a.id)}"><img class="ph" src="${img(a)}" alt="" loading="lazy"><h3 class="t">${esc(T(a).t)}</h3><p>${esc(T(a).s)}</p><div class="meta">${kick(a)} · ${dateStr(a.date)}</div></a>`}
 function mo(a){return `<a class="mo" href="#/a/${esc(a.id)}"><div>${kick(a)}<h3 class="t">${esc(T(a).t)}</h3><div class="meta">${dateStr(a.date)}</div></div><img src="${img(a)}" alt="" loading="lazy"></a>`}
 function feat(a){return `<a class="feat" href="#/a/${esc(a.id)}"><img class="ph" src="${img(a)}" alt="" loading="lazy">${kick(a)}<h3 class="t">${esc(T(a).t)}</h3><p>${esc(T(a).s)}</p></a>`}
@@ -296,7 +300,7 @@ function setLang(l){L=UI[l]?l:"bn";const h=document.documentElement;h.lang=L;h.d
  $("#today").textContent=new Intl.DateTimeFormat(LOC[L],{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(new Date());
  $("#hijri").textContent="· "+hijri();
  $("#tagimg").classList.toggle("hide",L!=="bn");$("#tagtx").classList.toggle("hide",L==="bn");$("#tagtx").textContent=u("tag");
- $("#versetr").textContent=u("verse");$("#tkl").textContent=u("breaking");
+ $("#versetr").textContent=u("verse");$("#loginbtn span").textContent=u("login");$("#tkl").textContent=u("breaking");
  $("#mastl").innerHTML=`<a href="#/#submit">${esc(u("submit"))} ›</a><br>WhatsApp +880 1810-821377`;
  $("#tk").innerHTML=DATA.articles.slice(0,10).map(a=>`<a href="#/a/${esc(a.id)}">${esc(T(a).t)}</a>`).join("");
  $("#navin").innerHTML=`<img class="mini" src="assets/img/favicon.png" alt="">`+[["#/",u("home")]].concat(NAV.map(c=>["#/c/"+c,u(c)])).concat([["#/#video",u("video")],["#/#submit",u("submit")]]).map(([h,t])=>`<a href="${h}"${h==="#/#submit"?' class="sub"':""}>${esc(t)}</a>`).join("");
@@ -347,7 +351,7 @@ function article(id){SHOWN=new Set();const a=DATA.articles.find(x=>x.id===id);if
  const same=DATA.articles.filter(x=>x!==a&&catOf(x)===c);const other=DATA.articles.filter(x=>x!==a&&catOf(x)!==c);
  const p=place(a);
  $("#app").innerHTML=`<div class="art"><article><div class="crumb"><a href="#/c/${c}">${esc(u(c))}</a>${p?` <span>› ${esc(pl(p))}</span>`:""}<button class="pdfb" id="pdfbtn" title="${esc(u("pdf"))}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg><span>${esc(u("pdf"))}</span></button></div><h1>${esc(t.t)}</h1><p class="sub">${esc(t.s)}</p>
- <div class="by"><img src="assets/img/favicon.png" alt=""><div><b>${esc(u("desk"))}</b><div class="meta">${dateStr(a.date)}</div></div>${shareRow(a)}</div></div>
+ <div class="by"><img src="assets/img/favicon.png" alt=""><div><b>${a.by?esc(u("reporter"))+": "+esc(a.by):esc(u("desk"))}</b><div class="meta">${dateStr(a.date)}</div></div>${shareRow(a)}</div></div>
  ${media}${fig}<div class="body">${t.b.map(x=>`<p>${esc(x)}</p>`).join("")}</div>${gal}${src}<div class="sharebox"><b>${esc(u("shareT"))}</b>${shareRow(a)}</div>
  <div class="rel">${head("related")}<div class="grid">${same.concat(other).slice(0,4).map(card).join("")}</div></div></article>
  <aside class="aside">${head("latest")}<div class="mlist">${other.slice(0,6).map(mo).join("")}</div></aside></div>`;
@@ -371,7 +375,7 @@ async function makePdf(a){const b=$("#pdfbtn"),lbl=b.querySelector("span"),old=l
  const t=T(a),c=catOf(a),p=place(a),url=location.origin+location.pathname+"#/a/"+a.id;
  const el=document.createElement("div");el.id="pdfsheet";el.dir=document.documentElement.dir;el.lang=L;
  el.innerHTML=`<div style="padding:12px 40px"><div class="ph1"><img src="assets/img/logo.png" alt=""><div><b style="font-size:22px">দিশারি | Dishari</b><br><img class="tg" src="assets/hl/tagline-dark.png" alt=""></div><div class="r">dishari-news.pages.dev<br>${dateStr(a.date)}</div></div>
- <div class="k">${esc(u(c))}${p?" · "+esc(pl(p)):""}</div><h1>${esc(t.t)}</h1><p class="sb">${esc(t.s)}</p><div class="mt">${esc(u("desk"))} · ${dateStr(a.date)}</div>
+ <div class="k">${esc(u(c))}${p?" · "+esc(pl(p)):""}</div><h1>${esc(t.t)}</h1><p class="sb">${esc(t.s)}</p><div class="mt">${a.by?esc(u("reporter"))+": "+esc(a.by):esc(u("desk"))} · ${dateStr(a.date)}</div>
  ${a.img?`<img class="hero" src="${img(a)}" alt="">`:""}${t.b.map(x=>`<p>${esc(x)}</p>`).join("")}
  ${(a.gallery&&a.gallery.length)?`<div class="gl">${a.gallery.map(g=>`<img src="${esc(ip(g))}" alt="">`).join("")}</div>`:""}
  ${a.src?`<div class="sr"><b>${esc(u("srcT"))}:</b> ${esc(a.src[0])}<br>${esc(a.src[1])}</div>`:""}
@@ -394,7 +398,7 @@ $("#yr").textContent=new Date().getFullYear();
 let start="bn";try{start=localStorage.getItem("dl")||"bn"}catch(e){}
 const q=new URLSearchParams(location.search).get("lang");if(q)start=q;
 setLang(start);
-fetch("content/news.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.articles){DATA.articles=d.articles;setLang(L)}}).catch(()=>{});
+fetch("content/news.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.articles){DATA.articles=d.articles;prep();setLang(L)}}).catch(()=>{});
 </script>
 </body>
 </html>

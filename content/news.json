@@ -3,7 +3,7 @@
   {
    "id": "mohila-medical",
    "cat": "country",
-   "date": "2026-12",
+   "date": "2026-12-24",
    "hl": true,
    "img": "mohila-medical.jpg",
    "gallery": [
@@ -77,7 +77,8 @@
    },
    "hls": "assets/video/mohila-medical/index.txt",
    "district": "কুড়িগ্রাম",
-   "lead": true
+   "lead": true,
+   "ts": 1798120800000
   },
   {
    "id": "family-card-phase4",

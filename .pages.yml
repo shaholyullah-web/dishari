@@ -25,9 +25,25 @@ content:
             type: select
             options:
               values:
-                - { value: news, label: "সংবাদ" }
+                - { value: national, label: "জাতীয়" }
+                - { value: politics, label: "রাজনীতি" }
+                - { value: country, label: "সারাদেশ" }
+                - { value: world, label: "আন্তর্জাতিক" }
+                - { value: islam, label: "ইসলাম" }
+                - { value: economy, label: "অর্থনীতি" }
+                - { value: sports, label: "খেলা" }
+                - { value: tech, label: "প্রযুক্তি" }
+                - { value: edu, label: "শিক্ষা" }
+                - { value: health, label: "স্বাস্থ্য" }
                 - { value: podcast, label: "পডকাস্ট" }
                 - { value: interview, label: "সাক্ষাৎকার" }
+          - name: region
+            label: "অঞ্চল (শুধু আন্তর্জাতিক খবরে)"
+            type: select
+            options:
+              values: ["মধ্যপ্রাচ্য", "দক্ষিণ এশিয়া", "আমেরিকা", "ইউরোপ", "এশিয়া", "আফ্রিকা"]
+          - { name: country, label: "দেশ (যেমন: ফিলিস্তিন, সৌদি আরব)", type: string }
+          - { name: district, label: "জেলা (শুধু সারাদেশ খবরে, যেমন: কুড়িগ্রাম)", type: string }
           - name: date
             label: "প্রকাশের তারিখ"
             type: date
@@ -36,7 +52,7 @@ content:
             description: "একসাথে একটি খবরেই চালু রাখুন।"
             type: boolean
           - name: img
-            label: "প্রধান ছবি"
+            label: "থাম্বনেইল / প্রধান ছবি (১৬:৯)"
             description: "খবরের ছবি আপলোড করুন (JPG/PNG)। চওড়া ছবি ভালো দেখায়।"
             type: image
           - name: gallery
@@ -58,6 +74,10 @@ content:
             label: "ফেসবুক পোস্ট বা রিলের লিংক (ঐচ্ছিক)"
             description: "রিলের লিংক দিলে খবরের ভেতরে ভিডিওটি চলবে।"
             type: string
+          - name: src
+            label: "তথ্যসূত্র (অন্য সংবাদমাধ্যম থেকে নিলে): প্রথম ঘরে নাম, দ্বিতীয় ঘরে লিংক"
+            type: string
+            list: { min: 0, max: 2 }
           - name: en
             label: "English (ঐচ্ছিক)"
             description: "খালি রাখলে এই ভাষায় বাংলা লেখাই দেখাবে।"

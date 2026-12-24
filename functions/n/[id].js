@@ -1,4 +1,6 @@
 // Share page for one news item: gives Facebook/Messenger/WhatsApp a proper preview, then opens the article.
+function hsh(t){let h=5381;for(const ch of String(t||""))h=((h<<5)+h+ch.codePointAt(0))|0;return (h>>>0).toString(36)}
+const sid = x => x.id || ("n" + String(x.date || "").replace(/-/g, "") + "-" + hsh(x.bn && x.bn.t));
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 export async function onRequest({ params, request, env }) {
   const url = new URL(request.url);
@@ -7,7 +9,7 @@ export async function onRequest({ params, request, env }) {
   try {
     const r = await env.ASSETS.fetch(new URL("/content/news.json", url.origin));
     const d = await r.json();
-    a = (d.articles || []).find(x => x.id === id);
+    a = (d.articles || []).find(x => sid(x) === id);
   } catch (e) {}
   const target = `/#/a/${encodeURIComponent(id)}`;
   if (!a) return Response.redirect(new URL(target, url.origin).toString(), 302);

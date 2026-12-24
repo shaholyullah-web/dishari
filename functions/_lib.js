@@ -1,6 +1,6 @@
 // Shared helpers for Dishari's admin API (Google sign-in + Cloudflare KV storage).
 export const OWNER = "shaholyullah@gmail.com";
-export const CLIENT_ID = "__GOOGLE_CLIENT_ID__";
+export const CLIENT_ID = "958756998410-pn5k2q1pae4e23e9k5ubiqasgebcio6n.apps.googleusercontent.com";
 export const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
 export async function getList(env, key) { try { return JSON.parse((await env.NEWS.get(key)) || "[]"); } catch (e) { return []; } }
 export async function putList(env, key, v) { await env.NEWS.put(key, JSON.stringify(v)); }

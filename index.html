@@ -311,7 +311,7 @@ function home(){const A=DATA.articles;const ld=A[0];const rest=A.filter(a=>a!==l
  const mids=rest.slice(0,2),latest=rest.slice(2,9);SHOWN=new Set([ld,...mids]);
  let h=`<div class="topgrid">${lead(ld)}<div class="mid">${mids.map(a=>`<a href="#/a/${esc(a.id)}"><img class="ph" src="${img(a)}" alt="">${kick(a)}<h2 class="t">${esc(T(a).t)}</h2><div class="meta">${dateStr(a.date)}</div></a>`).join("")}</div>
  <div class="latest"><h3>${esc(u("latest"))}</h3><ol>${latest.map(a=>`<li><a href="#/a/${esc(a.id)}">${kick(a)}<span class="t">${esc(T(a).t)}</span></a></li>`).join("")}</ol></div></div>`;
- h+=block("national")+block("islam")+block("world")+block("politics")+block("country")+block("economy")+block("sports");
+ h+=block("islam")+block("national")+block("world")+block("politics")+block("country")+block("economy")+block("sports");
  h+=`<section class="blk"><div class="trio">${mini("tech")}${mini("health")}${mini("edu")}</div></section>`;
  h+=gridBlock("podcast")+gridBlock("interview");
  const vids=A.filter(a=>a.yt||a.mp4||a.hls);

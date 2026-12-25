@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "wahi-exam-card",
+   "cat": "edu",
+   "date": "2026-12-25",
+   "ts": 1798186544334,
+   "district": "কুড়িগ্রাম",
+   "img": "assets/img/th/wahi-exam-card.jpg",
+   "bn": {
+    "t": "ওহী ইন্টারন্যাশনাল স্কুলে নিয়োগ পরীক্ষা সম্পন্ন, ফল জানা যাবে ফেসবুক পেজে",
+    "s": "সিভি বাছাই করে লিখিত পরীক্ষায় ডাকা হয় ৯০ থেকে ৯৫ জনকে",
+    "b": [
+     "কুড়িগ্রামের ওহী ইন্টারন্যাশনাল স্কুলে শিক্ষক ও কর্মকর্তা নিয়োগের লিখিত পরীক্ষা শেষ হয়েছে। জমা পড়া অনেক সিভি থেকে বাছাই করে ৯০ থেকে ৯৫ জনকে পরীক্ষায় ডাকা হয়।",
+     "▸ পদ: উপাধ্যক্ষ, শিক্ষক (ইংরেজি ও গণিত), অ্যাডমিন অফিসার ও ক্লাস অ্যাসিস্ট্যান্ট\n▸ ফল: স্কুলের অফিসিয়াল ফেসবুক পেজে জানানো হবে\n▸ পরের ধাপ: ভাইভা"
+    ]
+   },
+   "en": {
+    "t": "Recruitment test completed at Wahi International School; results on its Facebook page",
+    "s": "90 to 95 shortlisted candidates were called for the written test",
+    "b": [
+     "The written test to recruit teachers and officials at Wahi International School, Kurigram, has been completed. From the many CVs submitted, 90 to 95 candidates were shortlisted and called.",
+     "▸ Results: on the school's official Facebook page\n▸ Next step: viva"
+    ]
+   }
+  },
+  {
    "id": "wahi-principal-qa",
    "cat": "interview",
    "date": "2026-12-25",

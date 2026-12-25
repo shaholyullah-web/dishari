@@ -1,6 +1,55 @@
 {
  "articles": [
   {
+   "id": "wahi-principal-qa",
+   "cat": "interview",
+   "date": "2026-12-25",
+   "ts": 1798186322069,
+   "district": "কুড়িগ্রাম",
+   "img": "assets/img/th/wahi-principal-qa.jpg",
+   "yt": "IZ8tc4lMmrA",
+   "src": [
+    "ওহী ইন্টারন্যাশনাল স্কুলের পডকাস্ট",
+    "https://www.youtube.com/watch?v=IZ8tc4lMmrA"
+   ],
+   "bn": {
+    "t": "ওহী ইন্টারন্যাশনাল স্কুল নিয়ে অভিভাবকদের যত প্রশ্ন, উত্তর দিলেন অধ্যক্ষ",
+    "s": "স্কুল নাকি মাদ্রাসা, বেতন বেশি কি না, প্রাইভেট লাগবে কি না, হিফজের সুযোগ আছে কি না: খোলামেলা কথা বললেন শেখ মো. শহিদুল ইসলাম",
+    "b": [
+     "সন্তানকে কোন স্কুলে দেবেন, এ সিদ্ধান্তের আগে অভিভাবকদের মনে অনেক প্রশ্ন থাকে। কুড়িগ্রামের ওহী ইন্টারন্যাশনাল স্কুল নিয়ে এমন প্রশ্নগুলো একত্র করে রাখা হয়েছিল স্কুলটির অধ্যক্ষ শেখ মো. শহিদুল ইসলামের সামনে। গত ১৭ নভেম্বর স্কুলের ফেসবুক পেজে প্রকাশিত ৩৩ মিনিটের পডকাস্টে তিনি একে একে সেগুলোর উত্তর দেন। তাঁর বক্তব্যের মূল কথা তুলে ধরা হলো।",
+     "প্রশ্ন: এটি স্কুল, নাকি মাদ্রাসা?\nউত্তর: অধ্যক্ষ বলেন, ‘স্কুল’ ইংরেজি শব্দ, ‘মাদ্রাসা’ আরবি; দুটিরই বাংলা অর্থ বিদ্যালয়। এখানে বাংলা ছাড়া জাতীয় শিক্ষাক্রমের সব বই ইংরেজি ভার্সনে পড়ানো হয়। এর সঙ্গে আছে আরবি ভাষা, নূরানী, নাজেরা ও হিফজুল কোরআন। তাই কেউ স্কুল বললেও ঠিক, মাদ্রাসা বললেও অসুবিধা নেই।",
+     "প্রশ্ন: বাংলা মাধ্যমে তৃতীয় শ্রেণিতে পড়া শিশু কি সরাসরি এখানে চতুর্থ শ্রেণিতে ভর্তি হতে পারবে?\nউত্তর: পারবে। অধ্যক্ষ জানান, স্কুলটির প্রায় ৯৮ শতাংশ শিক্ষার্থীই এসেছে বাংলা ভার্সন থেকে। পাঠ্যক্রম সেভাবেই সাজানো, মানিয়ে নিতে সর্বোচ্চ তিন মাস লাগে।",
+     "প্রশ্ন: হিফজ করার সুযোগ ও আবাসিক ব্যবস্থা আছে কি?\nউত্তর: আছে, আবাসিক ও অনাবাসিক দুভাবেই। যে শ্রেণিতেই পড়ুক, উপযোগী হলে শিক্ষার্থী হিফজ শুরু করতে পারে। তখন বাংলা, ইংরেজি, আরবি ও গণিত, এই চার ক্লাস বাধ্যতামূলক থাকে। তিনি জানান, সম্প্রতি সবক অনুষ্ঠানে নার্সারি থেকে দ্বিতীয় শ্রেণির ৭৩ শিক্ষার্থী নূরানী থেকে নাজেরায় উঠেছে, দুজন হিফজের সবক নিয়েছে এবং একজন হিফজ শেষ করেছে।",
+     "প্রশ্ন: মাসিক বেতন কি বেশি? কমানোর সুযোগ আছে?\nউত্তর: অধ্যক্ষ মনে করেন, সুবিধার তুলনায় বেতন বেশি নয়। তাঁর যুক্তি, অ্যাবাকাস, ড্রইং, আবৃত্তি এবং ইংরেজি ও আরবি স্পোকেন শেখানোর জন্য আলাদা ফি নেওয়া হয় না। একই ধরনের স্কুলে রংপুর বা ঢাকায় খরচ অনেক বেশি বলেও দাবি করেন তিনি। বেতন কমানো হবে কি না, সে বিষয়ে সরাসরি কিছু বলেননি।",
+     "প্রশ্ন: আলাদা প্রাইভেট বা কোচিং লাগবে?\nউত্তর: না। অধ্যক্ষের ভাষায়, ‘এখানে যারা পড়ে, তাদের প্রাইভেট পড়তে হয় না।’ দ্বিতীয় থেকে সপ্তম শ্রেণি পর্যন্ত ক্লাস শেষে অতিরিক্ত ক্লাসে না বোঝা পড়া বুঝিয়ে দেওয়া হয়। প্রি-প্লে থেকে প্রথম শ্রেণি পর্যন্ত প্রতি ক্লাসে সার্বক্ষণিক দুজন শিক্ষক থাকেন। প্রি-প্লের প্রতি শাখায় শিক্ষার্থী ২০ জন, প্লেতে ২২, নার্সারি ও প্রথম শ্রেণিতে ২৬ জন।",
+     "প্রশ্ন: এখান থেকে পড়ে কি আলেম হওয়া যাবে?\nউত্তর: অধ্যক্ষ বলেন, আলেম হতে হলে সবার আগে আরবি ভালো জানা দরকার। শিক্ষার্থীরা যেন দুই থেকে তিন বছরে আরবি আয়ত্ত করতে পারে, পাঠ্যক্রম সেভাবে সাজানো। তাঁর আশা, এখানকার শিক্ষার্থীরা একদিন দারুল উলুম দেওবন্দ, আল-আজহার ও মদিনা বিশ্ববিদ্যালয়ে পড়বে।",
+     "প্রশ্ন: আরবি না ইংরেজি, কোনটিতে গুরুত্ব বেশি?\nউত্তর: দুটিতেই সমান। ইংরেজিতে যেমন ১০০ নম্বরের পরীক্ষা হয়, আরবিতেও তেমনি ১০০ নম্বরের পরীক্ষা হয়।",
+     "প্রশ্ন: যে শিশু আরবি কিছুই পারে না, সে কীভাবে তাল মেলাবে?\nউত্তর: কোরআনের ক্লাস শ্রেণি ধরে নয়, দক্ষতা ধরে হয়। নূরানী, নাজেরা ও হিফজ, এই তিন দলে ভাগ করা হয়। যে যেখানে আছে, সেখান থেকেই শুরু করে।",
+     "প্রশ্ন: মূল সড়কের পাশে স্কুল, নিরাপত্তার কী ব্যবস্থা?\nউত্তর: সিঁড়ি, লিফট ও প্রতিটি তলায় নিরাপত্তাকর্মী আছেন। অভিভাবক ছাড়া কোনো শিশু একা বের হতে পারে না। আইডি কার্ড পাঞ্চ করলে স্কুলে ঢোকা ও বের হওয়ার বার্তা অভিভাবকের ফোনে চলে যায়। স্কুলের গাড়িতে চালকের সঙ্গে একজন সহকারী থাকেন।",
+     "প্রশ্ন: সামনে আরও ওপরের শ্রেণি চালু হবে?\nউত্তর: পঞ্চম শ্রেণি পর্যন্ত দিয়ে শুরু, এ বছর ষষ্ঠ শ্রেণি চলছে, আগামী বছর সপ্তম। এভাবে প্রতিবছর একটি করে শ্রেণি বাড়িয়ে উচ্চমাধ্যমিক পর্যন্ত নেওয়ার পরিকল্পনা আছে।",
+     "প্রশ্ন: ক্যাডেট কলেজ ও বৃত্তি পরীক্ষার প্রস্তুতি?\nউত্তর: ক্যাডেট কলেজের জন্য আলাদা কোচিং লাগবে না বলে জানান অধ্যক্ষ। চতুর্থ শ্রেণি থেকেই সেই প্রস্তুতি মাথায় রেখে সিলেবাস সাজানো। পঞ্চম শ্রেণির শিক্ষার্থীরা এ বছর প্রথমবারের মতো ইংরেজি ভার্সনে বৃত্তি পরীক্ষায় অংশ নিচ্ছে।",
+     "প্রশ্ন: মর্নিং ও ডে শিফটে কি আলাদা শিক্ষক?\nউত্তর: না, দুই শিফটেই একই শিক্ষক পড়ান। দুই শিফট শুধু প্রি-প্লে থেকে দ্বিতীয় শ্রেণি পর্যন্ত।\n▸ প্রি-প্লে থেকে নার্সারি: মর্নিং সকাল ৯টা থেকে ১১টা ৩০, ডে দুপুর ১২টা থেকে ২টা ৩০\n▸ প্রথম ও দ্বিতীয় শ্রেণি: মর্নিং সকাল ৮টা ৪৫ থেকে দুপুর ১২টা ১০, ডে দুপুর ১২টা ৩৫ থেকে বিকেল ৪টা",
+     "যাঁরা এখনো সিদ্ধান্ত নিতে পারেননি, তাঁদের উদ্দেশে অধ্যক্ষের পরামর্শ: ভয় বা হতাশায় না ভুগে শুরু করুন, আর সন্তানের জন্য জেনে-বুঝে সিদ্ধান্ত নিন। সাক্ষাৎকারটি নভেম্বরে নেওয়া, তাই আসন, বেতন ও ভর্তির সর্বশেষ তথ্য স্কুলে যোগাযোগ করে জেনে নেওয়া ভালো।"
+    ]
+   },
+   "en": {
+    "t": "Wahi International School: the principal answers parents' questions",
+    "s": "Is it a school or a madrasa, are the fees high, will children need private tuition: Sheikh Md. Shahidul Islam responds",
+    "b": [
+     "Questions from parents about Wahi International School in Kurigram were put to its principal, Sheikh Md. Shahidul Islam, in a 33-minute podcast published on the school's Facebook page on 17 November. These are the main points of his answers.",
+     "Question: Is it a school or a madrasa?\nAnswer: Both words mean a place of learning, he said. The national curriculum is taught in English version (except Bangla), together with Arabic, Noorani, Nazera and Hifz.",
+     "Question: Can a child move from a Bangla-version school?\nAnswer: Yes. About 98 per cent of its students came from Bangla version, he said, and need at most three months to adjust.",
+     "Question: Is Hifz available?\nAnswer: Yes, both residential and non-residential, alongside four compulsory classes: Bangla, English, Arabic and mathematics.",
+     "Question: Are the fees high?\nAnswer: Not for what is offered, in his view. Abacus, drawing, recitation and spoken English and Arabic carry no extra fee. He did not say directly whether fees could be reduced.",
+     "Question: Is private tuition needed?\nAnswer: No. Extra classes are held after school from Class Two to Seven, and two teachers stay in each class from Pre-Play to Class One.",
+     "Question: What about safety?\nAnswer: There are guards on the stairs, in the lift and on every floor, and parents get a phone message when a child enters or leaves.",
+     "Question: Will higher classes open?\nAnswer: One class will be added every year, up to higher secondary level.",
+     "Question: Do the morning and day shifts have different teachers?\nAnswer: No, the same teachers take both. The two shifts run only from Pre-Play to Class Two.",
+     "The interview dates from November, so parents should check seats, fees and admission details with the school."
+    ]
+   }
+  },
+  {
    "id": "wahi-recruit-exam",
    "cat": "edu",
    "date": "2026-12-25",

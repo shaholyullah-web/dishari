@@ -30,7 +30,7 @@
    "date": "2026-12-25",
    "ts": 1798186322069,
    "district": "কুড়িগ্রাম",
-   "img": "assets/img/th/wahi-principal-qa.jpg",
+   "img": "assets/img/th/wahi-principal-card.jpg",
    "yt": "IZ8tc4lMmrA",
    "src": [
     "ওহী ইন্টারন্যাশনাল স্কুলের পডকাস্ট",
@@ -71,7 +71,8 @@
      "Question: Do the morning and day shifts have different teachers?\nAnswer: No, the same teachers take both. The two shifts run only from Pre-Play to Class Two.",
      "The interview dates from November, so parents should check seats, fees and admission details with the school."
     ]
-   }
+   },
+   "top": "img"
   },
   {
    "id": "wahi-recruit-exam",

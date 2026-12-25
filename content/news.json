@@ -79,9 +79,16 @@
    "date": "2026-12-25",
    "ts": 1798182946756,
    "district": "কুড়িগ্রাম",
-   "img": "assets/img/th/wahi-exam-1.jpg",
+   "img": "assets/img/th/wahi-exam-frame.jpg",
    "gallery": [
-    "assets/img/th/wahi-exam-2.jpg"
+    "assets/img/th/wahi-exam-g1.jpg",
+    "assets/img/th/wahi-exam-g2.jpg",
+    "assets/img/th/wahi-exam-g3.jpg",
+    "assets/img/th/wahi-exam-g4.jpg",
+    "assets/img/th/wahi-exam-g5.jpg",
+    "assets/img/th/wahi-exam-g6.jpg",
+    "assets/img/th/wahi-exam-g7.jpg",
+    "assets/img/th/wahi-exam-g8.jpg"
    ],
    "bn": {
     "t": "ওহী ইন্টারন্যাশনাল স্কুলে শিক্ষক ও কর্মকর্তা নিয়োগের লিখিত পরীক্ষা সম্পন্ন",
